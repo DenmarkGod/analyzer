@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T05:33:48.071Z",
+  "updatedAt": "2026-11-29T15:01:14.008Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -66873
+        "count": 20,
+        "amount": 23621,
+        "movementAmount": -43252
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 239,
-        "amount": 311291,
-        "movementAmount": 2092
+        "count": 259,
+        "amount": 334912,
+        "movementAmount": 25714
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 1168,
-        "amount": 1366020,
-        "movementAmount": -74279
+        "count": 1188,
+        "amount": 1389641,
+        "movementAmount": -50658
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-08-31",
-      "quantity": 23,
-      "sum": 21764
+      "quantity": 16,
+      "sum": 16166
     },
     {
       "date": "2026-09-01",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-11-29",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 11,
+      "sum": 13925
     }
   ],
   "ordersTrend": [
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4542,
-    "totalValueRub": 1596253,
+    "totalValueRub": 1585456,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1755,35 +1755,35 @@
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 565
+        "stockDays": 566
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 565
+        "stockDays": 566
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 565
+        "stockDays": 566
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 565
+        "stockDays": 566
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 565
+        "stockDays": 566
       }
     ],
     "outOfStock": [
@@ -1928,13 +1928,13 @@
         "stock": 0
       },
       {
-        "name": "ЭДО POD Система PLONQ Meta Smart Серебристый",
-        "code": "05804",
+        "name": "ЭДО POD Система PLONQ Meta Lite Серебристый",
+        "code": "05237",
         "stock": 0
       },
       {
-        "name": "Набор Smoant Charon Racer kit Blaze - Пламя",
-        "code": "04219",
+        "name": "ЭДО POD Система PLONQ Meta Smart Серебристый",
+        "code": "05804",
         "stock": 0
       }
     ]
@@ -1975,14 +1975,22 @@
     {
       "name": "Картридж Vaporesso XROS 0.6 Ом 2мл (Corex 3.0-B)",
       "code": "05376",
-      "quantity": 30,
-      "sum": 10550,
-      "profit": 6686,
+      "quantity": 29,
+      "sum": 10200,
+      "profit": 6474,
       "margin": 63
     },
     {
       "name": "БПК Картридж QWERTY Split 20000 Киви Маракуйя Гуава",
       "code": "05921",
+      "quantity": 8,
+      "sum": 9680,
+      "profit": 5880,
+      "margin": 61
+    },
+    {
+      "name": "БПК Картридж QWERTY Split 20000 Мята",
+      "code": "05920",
       "quantity": 8,
       "sum": 9680,
       "profit": 5880,
@@ -2005,14 +2013,6 @@
       "margin": 100
     },
     {
-      "name": "БПК Картридж QWERTY Split 20000 Мята",
-      "code": "05920",
-      "quantity": 7,
-      "sum": 8470,
-      "profit": 5145,
-      "margin": 61
-    },
-    {
       "name": "ОС PAFOS 20.000 new Клубника киви лимон / Strawberry Kiwi lemon",
       "code": "03328",
       "quantity": 3,
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1479227,
-      "profit": 792938,
+      "sum": 1479339,
+      "profit": 793496,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21134,
-      "sum": 22573761,
-      "profit": 11818783,
-      "lastDemandDate": "2026-11-28 22:09:00.000"
+      "demandsCount": 21154,
+      "sum": 22597382,
+      "profit": 11831608,
+      "lastDemandDate": "2026-11-29 17:59:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
