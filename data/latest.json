@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:06:16.698Z",
+  "updatedAt": "2026-12-01T00:59:22.595Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -9,7 +9,7 @@
       "sales": {
         "count": 0,
         "amount": 0,
-        "movementAmount": -40454
+        "movementAmount": -49243
       },
       "orders": {
         "count": 0,
@@ -17,18 +17,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1429947,
+        "income": 1452822,
         "outcome": 0,
-        "balance": 7019383,
-        "todayMovement": 1429947,
-        "movement": 1429947
+        "balance": 7105529,
+        "todayMovement": 1452822,
+        "movement": 1452822
       }
     },
     "week": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -351745
+        "count": 42,
+        "amount": 49243,
+        "movementAmount": -302502
       },
       "orders": {
         "count": 0,
@@ -36,18 +36,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1429947,
+        "income": 1452822,
         "outcome": 0,
-        "balance": 7019383,
-        "todayMovement": 1429947,
-        "movement": 1429947
+        "balance": 7105529,
+        "todayMovement": 1452822,
+        "movement": 1452822
       }
     },
     "month": {
       "sales": {
-        "count": 1202,
-        "amount": 1406474,
-        "movementAmount": -33825
+        "count": 0,
+        "amount": 0,
+        "movementAmount": -1455717
       },
       "orders": {
         "count": 0,
@@ -55,20 +55,15 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1429947,
+        "income": 1452822,
         "outcome": 0,
-        "balance": 7019383,
-        "todayMovement": 1429947,
-        "movement": 1429947
+        "balance": 7105529,
+        "todayMovement": 1452822,
+        "movement": 1452822
       }
     }
   },
   "salesTrend": [
-    {
-      "date": "2026-09-01",
-      "quantity": 57,
-      "sum": 59535
-    },
     {
       "date": "2026-09-02",
       "quantity": 34,
@@ -516,16 +511,16 @@
     },
     {
       "date": "2026-11-30",
+      "quantity": 42,
+      "sum": 49243
+    },
+    {
+      "date": "2026-12-01",
       "quantity": 0,
       "sum": 0
     }
   ],
   "ordersTrend": [
-    {
-      "date": "2026-09-01",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-09-02",
       "quantity": 0,
@@ -975,18 +970,17 @@
       "date": "2026-11-30",
       "quantity": 0,
       "sum": 0
+    },
+    {
+      "date": "2026-12-01",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "moneyTrend": {
-    "creditTotal": 16626174,
+    "creditTotal": 16712320,
     "debitTotal": 9606791,
     "series": [
-      {
-        "date": "2026-09-01",
-        "credit": 0,
-        "debit": 0,
-        "balance": 0
-      },
       {
         "date": "2026-09-02",
         "credit": 57800,
@@ -1523,6 +1517,12 @@
       },
       {
         "date": "2026-11-30",
+        "credit": 86147,
+        "debit": 0,
+        "balance": 86147
+      },
+      {
+        "date": "2026-12-01",
         "credit": 0,
         "debit": 0,
         "balance": 0
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4542,
-    "totalValueRub": 1574143,
+    "totalValueRub": 1545284,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1548,7 +1548,7 @@
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Клубника Киви Гранат",
         "code": "05319",
-        "stock": -2,
+        "stock": -3,
         "uom": "шт"
       },
       {
@@ -1572,6 +1572,12 @@
       {
         "name": "Ароматизатор пищевой OffLine со вкусом Фруктовый чай",
         "code": "04335",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Арбузный Рондо",
+        "code": "03810",
         "stock": 0,
         "uom": "шт"
       },
@@ -1706,12 +1712,6 @@
         "code": "01486",
         "stock": 0,
         "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Garnet - Гранат",
-        "code": "01487",
-        "stock": 1,
-        "uom": "шт"
       }
     ],
     "staleStock": [
@@ -1755,35 +1755,35 @@
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 566
+        "stockDays": 567
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 566
+        "stockDays": 567
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 566
+        "stockDays": 567
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 566
+        "stockDays": 567
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 566
+        "stockDays": 567
       }
     ],
     "outOfStock": [
@@ -1943,17 +1943,17 @@
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 106,
-      "sum": 37100,
-      "profit": 22152,
+      "quantity": 108,
+      "sum": 37800,
+      "profit": 22556,
       "margin": 60
     },
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
-      "quantity": 93,
-      "sum": 32420,
-      "profit": 18456,
+      "quantity": 94,
+      "sum": 32770,
+      "profit": 18658,
       "margin": 58
     },
     {
@@ -2005,12 +2005,12 @@
       "margin": 100
     },
     {
-      "name": "БПК Картридж QWERTY Split 20000 Киви Маракуйя Гуава",
-      "code": "05921",
-      "quantity": 7,
-      "sum": 8470,
-      "profit": 5145,
-      "margin": 61
+      "name": "ОС PAFOS 20.000 Грейпфрут / Grapefruit",
+      "code": "03321",
+      "quantity": 3,
+      "sum": 8430,
+      "profit": 4730,
+      "margin": 56
     },
     {
       "name": "ОС PAFOS 20.000 Клюква Содовая/Cranberry Soda",
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1454747,
-      "profit": 781568,
+      "sum": 1456119,
+      "profit": 783736,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21168,
-      "sum": 22614215,
-      "profit": 11840150,
-      "lastDemandDate": "2026-11-29 21:42:00.000"
+      "demandsCount": 21210,
+      "sum": 22663458,
+      "profit": 11866721,
+      "lastDemandDate": "2026-11-30 23:04:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
