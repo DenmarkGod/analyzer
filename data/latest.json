@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:17:10.437Z",
+  "updatedAt": "2026-12-05T05:58:04.317Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 45,
-        "amount": 51587,
-        "movementAmount": 6129
+        "count": 0,
+        "amount": 0,
+        "movementAmount": -51586
       },
       "orders": {
         "count": 0,
@@ -64,11 +64,6 @@
     }
   },
   "salesTrend": [
-    {
-      "date": "2026-09-05",
-      "quantity": 9,
-      "sum": 7211
-    },
     {
       "date": "2026-09-06",
       "quantity": 37,
@@ -516,16 +511,16 @@
     },
     {
       "date": "2026-12-04",
-      "quantity": 41,
-      "sum": 48028
+      "quantity": 45,
+      "sum": 51587
+    },
+    {
+      "date": "2026-12-05",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "ordersTrend": [
-    {
-      "date": "2026-09-05",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-09-06",
       "quantity": 0,
@@ -975,18 +970,17 @@
       "date": "2026-12-04",
       "quantity": 0,
       "sum": 0
+    },
+    {
+      "date": "2026-12-05",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "moneyTrend": {
     "creditTotal": 16887423,
     "debitTotal": 9606791,
     "series": [
-      {
-        "date": "2026-09-05",
-        "credit": 25651,
-        "debit": 0,
-        "balance": 25651
-      },
       {
         "date": "2026-09-06",
         "credit": 0,
@@ -1523,6 +1517,12 @@
       },
       {
         "date": "2026-12-04",
+        "credit": 50297,
+        "debit": 0,
+        "balance": 50297
+      },
+      {
+        "date": "2026-12-05",
         "credit": 0,
         "debit": 0,
         "balance": 0
@@ -1720,35 +1720,35 @@
         "code": "00006",
         "stock": 3,
         "uom": "шт",
-        "stockDays": 581
+        "stockDays": 582
       },
       {
         "name": "HA-122 Мундштук алюминий 30 см",
         "code": "00897",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 576
+        "stockDays": 577
       },
       {
         "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
         "code": "00391",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 576
+        "stockDays": 577
       },
       {
         "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
         "code": "00403",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 576
+        "stockDays": 577
       },
       {
         "name": "Уголь ROCK CUBE 25mm 72 куб",
         "code": "2",
         "stock": 5,
         "uom": "шт",
-        "stockDays": 576
+        "stockDays": 577
       },
       {
         "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
@@ -1943,9 +1943,9 @@
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 107,
-      "sum": 37530,
-      "profit": 22434,
+      "quantity": 108,
+      "sum": 37880,
+      "profit": 22636,
       "margin": 60
     },
     {
@@ -2024,8 +2024,8 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1468923,
-      "profit": 792752,
+      "sum": 1469462,
+      "profit": 792338,
       "margin": 54
     }
   ],
