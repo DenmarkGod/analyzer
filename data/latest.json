@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:58:04.317Z",
+  "updatedAt": "2026-12-05T15:25:09.194Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -51586
+        "count": 18,
+        "amount": 21699,
+        "movementAmount": -29887
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 190,
-        "amount": 228836,
-        "movementAmount": -122909
+        "count": 208,
+        "amount": 250535,
+        "movementAmount": -101210
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 148,
-        "amount": 179593,
-        "movementAmount": -1276125
+        "count": 166,
+        "amount": 201292,
+        "movementAmount": -1254426
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-09-06",
-      "quantity": 37,
-      "sum": 41197
+      "quantity": 20,
+      "sum": 30421
     },
     {
       "date": "2026-09-07",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-05",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 9,
+      "sum": 8523
     }
   ],
   "ordersTrend": [
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4592,
-    "totalValueRub": 1616485,
+    "totalValueRub": 1606671,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1597,6 +1597,12 @@
         "name": "Ароматизатор пищевой PickMe со вкусом Грейпфрут — Кактус",
         "code": "03814",
         "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Земляника — Драгонфрут",
+        "code": "03816",
+        "stock": 1,
         "uom": "шт"
       },
       {
@@ -1706,12 +1712,6 @@
         "code": "01479",
         "stock": 0,
         "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Cane Mint - Тросниковая мята",
-        "code": "01855",
-        "stock": 0,
-        "uom": "шт"
       }
     ],
     "staleStock": [
@@ -1755,35 +1755,35 @@
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 571
+        "stockDays": 572
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 571
+        "stockDays": 572
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 571
+        "stockDays": 572
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 571
+        "stockDays": 572
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 571
+        "stockDays": 572
       }
     ],
     "outOfStock": [
@@ -1943,9 +1943,9 @@
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 108,
-      "sum": 37880,
-      "profit": 22636,
+      "quantity": 106,
+      "sum": 37180,
+      "profit": 22232,
       "margin": 60
     },
     {
@@ -2005,37 +2005,37 @@
       "margin": 60
     },
     {
+      "name": "БПК Картридж QWERTY Split 20000 Мята",
+      "code": "05920",
+      "quantity": 7,
+      "sum": 8470,
+      "profit": 5145,
+      "margin": 61
+    },
+    {
       "name": "ОС PAFOS 20.000 Грейпфрут / Grapefruit",
       "code": "03321",
       "quantity": 3,
       "sum": 8430,
       "profit": 4730,
       "margin": 56
-    },
-    {
-      "name": "БПК Электронная Сигарета Lost Mary BM16000 Черника Роза Лёд",
-      "code": "04627",
-      "quantity": 5,
-      "sum": 7742,
-      "profit": 3952,
-      "margin": 51
     }
   ],
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1469462,
-      "profit": 792338,
+      "sum": 1469764,
+      "profit": 793554,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21358,
-      "sum": 22843051,
-      "profit": 11965451,
-      "lastDemandDate": "2026-12-04 21:34:00.000"
+      "demandsCount": 21376,
+      "sum": 22864750,
+      "profit": 11977336,
+      "lastDemandDate": "2026-12-05 17:34:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
