@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:46:14.377Z",
+  "updatedAt": "2026-12-06T15:13:49.043Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -40180
+        "count": 19,
+        "amount": 26523,
+        "movementAmount": -13657
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 223,
-        "amount": 269016,
-        "movementAmount": -82729
+        "count": 242,
+        "amount": 295539,
+        "movementAmount": -56206
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 181,
-        "amount": 219773,
-        "movementAmount": -1235945
+        "count": 200,
+        "amount": 246296,
+        "movementAmount": -1209422
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-09-07",
-      "quantity": 23,
-      "sum": 21029
+      "quantity": 17,
+      "sum": 14877
     },
     {
       "date": "2026-09-08",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-06",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 13,
+      "sum": 18614
     }
   ],
   "ordersTrend": [
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4592,
-    "totalValueRub": 1595018,
+    "totalValueRub": 1583498,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1590,7 +1590,7 @@
       {
         "name": "Ароматизатор пищевой PickMe со вкусом Вишня — Лайм",
         "code": "03813",
-        "stock": 1,
+        "stock": 0,
         "uom": "шт"
       },
       {
@@ -1639,6 +1639,12 @@
         "name": "Ароматизатор пищевой PickMe со вкусом Синяя Малина",
         "code": "03829",
         "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Скандик — Лесные ягоды",
+        "code": "03830",
+        "stock": 1,
         "uom": "шт"
       },
       {
@@ -1706,12 +1712,6 @@
         "code": "01848",
         "stock": 1,
         "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Bubble Gum - Фруктовая жвачка",
-        "code": "01479",
-        "stock": 0,
-        "uom": "шт"
       }
     ],
     "staleStock": [
@@ -1755,35 +1755,35 @@
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 572
+        "stockDays": 573
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 572
+        "stockDays": 573
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 572
+        "stockDays": 573
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 572
+        "stockDays": 573
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 572
+        "stockDays": 573
       }
     ],
     "outOfStock": [
@@ -1943,17 +1943,17 @@
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 102,
-      "sum": 35780,
-      "profit": 21424,
+      "quantity": 99,
+      "sum": 34730,
+      "profit": 20818,
       "margin": 60
     },
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
-      "quantity": 96,
-      "sum": 33645,
-      "profit": 19342,
+      "quantity": 95,
+      "sum": 33295,
+      "profit": 19149,
       "margin": 58
     },
     {
@@ -1989,20 +1989,20 @@
       "margin": 59
     },
     {
+      "name": "БПК Картридж QWERTY Split 20000 Мята",
+      "code": "05920",
+      "quantity": 8,
+      "sum": 9559,
+      "profit": 5769,
+      "margin": 60
+    },
+    {
       "name": "Картридж к многоразовой электронной системе, Модель VOOPOO VMATE V2, 0,7 Ом, 3 мл",
       "code": "01473",
       "quantity": 26,
       "sum": 9100,
       "profit": 5434,
       "margin": 60
-    },
-    {
-      "name": "БПК Картридж QWERTY Split 20000 Мята",
-      "code": "05920",
-      "quantity": 7,
-      "sum": 8470,
-      "profit": 5145,
-      "margin": 61
     },
     {
       "name": "ОС PAFOS 20.000 Грейпфрут / Grapefruit",
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1465221,
-      "profit": 789781,
+      "sum": 1477969,
+      "profit": 797647,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21391,
-      "sum": 22883231,
-      "profit": 11987251,
-      "lastDemandDate": "2026-12-05 22:06:00.000"
+      "demandsCount": 21410,
+      "sum": 22909754,
+      "profit": 12002254,
+      "lastDemandDate": "2026-12-06 17:02:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
