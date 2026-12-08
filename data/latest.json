@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:09:24.297Z",
+  "updatedAt": "2026-12-08T01:13:52.259Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -9,7 +9,7 @@
       "sales": {
         "count": 0,
         "amount": 0,
-        "movementAmount": -44225
+        "movementAmount": -44646
       },
       "orders": {
         "count": 0,
@@ -17,18 +17,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1452883,
+        "income": 1453362,
         "outcome": 0,
-        "balance": 7358809,
-        "todayMovement": 1452883,
-        "movement": 1452883
+        "balance": 7398535,
+        "todayMovement": 1453362,
+        "movement": 1453362
       }
     },
     "week": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -313240
+        "count": 42,
+        "amount": 44646,
+        "movementAmount": -268594
       },
       "orders": {
         "count": 0,
@@ -36,18 +36,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1452883,
+        "income": 1453362,
         "outcome": 0,
-        "balance": 7358809,
-        "todayMovement": 1452883,
-        "movement": 1452883
+        "balance": 7398535,
+        "todayMovement": 1453362,
+        "movement": 1453362
       }
     },
     "month": {
       "sales": {
-        "count": 218,
-        "amount": 263998,
-        "movementAmount": -1191720
+        "count": 260,
+        "amount": 308644,
+        "movementAmount": -1147074
       },
       "orders": {
         "count": 0,
@@ -55,20 +55,15 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1452883,
+        "income": 1453362,
         "outcome": 0,
-        "balance": 7358809,
-        "todayMovement": 1452883,
-        "movement": 1452883
+        "balance": 7398535,
+        "todayMovement": 1453362,
+        "movement": 1453362
       }
     }
   },
   "salesTrend": [
-    {
-      "date": "2026-09-08",
-      "quantity": 25,
-      "sum": 21498
-    },
     {
       "date": "2026-09-09",
       "quantity": 27,
@@ -516,16 +511,16 @@
     },
     {
       "date": "2026-12-07",
+      "quantity": 42,
+      "sum": 44646
+    },
+    {
+      "date": "2026-12-08",
       "quantity": 0,
       "sum": 0
     }
   ],
   "ordersTrend": [
-    {
-      "date": "2026-09-08",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-09-09",
       "quantity": 0,
@@ -975,23 +970,22 @@
       "date": "2026-12-07",
       "quantity": 0,
       "sum": 0
+    },
+    {
+      "date": "2026-12-08",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "moneyTrend": {
-    "creditTotal": 16965601,
+    "creditTotal": 17005326,
     "debitTotal": 9606791,
     "series": [
       {
-        "date": "2026-09-08",
-        "credit": 0,
-        "debit": 0,
-        "balance": 0
-      },
-      {
         "date": "2026-09-09",
-        "credit": 40930,
+        "credit": 19969,
         "debit": 0,
-        "balance": 40930
+        "balance": 19969
       },
       {
         "date": "2026-09-10",
@@ -1523,6 +1517,12 @@
       },
       {
         "date": "2026-12-07",
+        "credit": 39725,
+        "debit": 0,
+        "balance": 39725
+      },
+      {
+        "date": "2026-12-08",
         "credit": 0,
         "debit": 0,
         "balance": 0
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4592,
-    "totalValueRub": 1572906,
+    "totalValueRub": 1551792,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1644,7 +1644,7 @@
       {
         "name": "Ароматизатор пищевой PickMe со вкусом Скандик — Лесные ягоды",
         "code": "03830",
-        "stock": 1,
+        "stock": 0,
         "uom": "шт"
       },
       {
@@ -1755,35 +1755,35 @@
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 573
+        "stockDays": 574
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 573
+        "stockDays": 574
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 573
+        "stockDays": 574
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 573
+        "stockDays": 574
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 573
+        "stockDays": 574
       }
     ],
     "outOfStock": [
@@ -1941,28 +1941,20 @@
   },
   "topProducts": [
     {
-      "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
-      "code": "03530",
-      "quantity": 97,
-      "sum": 33995,
-      "profit": 19592,
-      "margin": 58
-    },
-    {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 96,
-      "sum": 33680,
-      "profit": 20212,
+      "quantity": 93,
+      "sum": 32630,
+      "profit": 19606,
       "margin": 60
     },
     {
-      "name": "БПК Картридж QWERTY Split 20000 Ежевика Питахайя",
-      "code": "05913",
-      "quantity": 10,
-      "sum": 11919,
-      "profit": 7179,
-      "margin": 60
+      "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
+      "code": "03530",
+      "quantity": 89,
+      "sum": 31195,
+      "profit": 18052,
+      "margin": 59
     },
     {
       "name": "БПК POD-Система QWERTY Split 20000 Черника Малина Лёд",
@@ -1981,6 +1973,22 @@
       "margin": 61
     },
     {
+      "name": "БПК Картридж QWERTY Split 20000 Мята",
+      "code": "05920",
+      "quantity": 9,
+      "sum": 10769,
+      "profit": 6514,
+      "margin": 60
+    },
+    {
+      "name": "БПК Картридж QWERTY Split 20000 Ежевика Питахайя",
+      "code": "05913",
+      "quantity": 9,
+      "sum": 10709,
+      "profit": 6444,
+      "margin": 60
+    },
+    {
       "name": "Картридж Vaporesso XROS COREX 3.0 (TOP FILL) 3мл. 0.6 Ом - 1шт",
       "code": "06454",
       "quantity": 29,
@@ -1989,19 +1997,11 @@
       "margin": 59
     },
     {
-      "name": "БПК Картридж QWERTY Split 20000 Мята",
-      "code": "05920",
-      "quantity": 8,
-      "sum": 9559,
-      "profit": 5769,
-      "margin": 60
-    },
-    {
       "name": "Картридж к многоразовой электронной системе, Модель VOOPOO VMATE V2, 0,7 Ом, 3 мл",
       "code": "01473",
-      "quantity": 25,
-      "sum": 8750,
-      "profit": 5225,
+      "quantity": 26,
+      "sum": 9100,
+      "profit": 5434,
       "margin": 60
     },
     {
@@ -2013,29 +2013,29 @@
       "margin": 56
     },
     {
-      "name": "БПК Электронная Сигарета Lost Mary BM16000 Черника Роза Лёд",
-      "code": "04627",
-      "quantity": 5,
-      "sum": 7742,
-      "profit": 3952,
-      "margin": 51
+      "name": "БПК Картридж QWERTY Split 20000 Арбуз Лайм",
+      "code": "05917",
+      "quantity": 7,
+      "sum": 8349,
+      "profit": 5024,
+      "margin": 60
     }
   ],
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1468464,
-      "profit": 793069,
+      "sum": 1464052,
+      "profit": 792541,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21428,
-      "sum": 22927456,
-      "profit": 12012004,
-      "lastDemandDate": "2026-12-06 21:57:00.000"
+      "demandsCount": 21470,
+      "sum": 22972102,
+      "profit": 12036379,
+      "lastDemandDate": "2026-12-07 23:11:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
