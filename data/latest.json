@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:13:52.259Z",
+  "updatedAt": "2026-12-08T17:38:42.411Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -44646
+        "count": 36,
+        "amount": 38674,
+        "movementAmount": -5972
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 42,
-        "amount": 44646,
-        "movementAmount": -268594
+        "count": 78,
+        "amount": 83320,
+        "movementAmount": -229920
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 260,
-        "amount": 308644,
-        "movementAmount": -1147074
+        "count": 296,
+        "amount": 347318,
+        "movementAmount": -1108400
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-09-09",
-      "quantity": 27,
-      "sum": 20481
+      "quantity": 18,
+      "sum": 11862
     },
     {
       "date": "2026-09-10",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-08",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 21,
+      "sum": 21375
     }
   ],
   "ordersTrend": [
@@ -1531,11 +1531,17 @@
   },
   "stock": {
     "totalSkuCount": 4592,
-    "totalValueRub": 1551792,
+    "totalValueRub": 1529832,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
         "code": "05301",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой NUM Ням со вкусом Гибискус Черная смородина Малина",
+        "code": "05318",
         "stock": 1,
         "uom": "шт"
       },
@@ -1608,7 +1614,7 @@
       {
         "name": "Ароматизатор пищевой PickMe со вкусом Киви — Малина",
         "code": "03817",
-        "stock": 1,
+        "stock": 0,
         "uom": "шт"
       },
       {
@@ -1627,6 +1633,12 @@
         "name": "Ароматизатор пищевой PickMe со вкусом Манго — Малина",
         "code": "03824",
         "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Морс",
+        "code": "03827",
+        "stock": 1,
         "uom": "шт"
       },
       {
@@ -1700,18 +1712,6 @@
         "code": "01478",
         "stock": 1,
         "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Blueberry - Голубика",
-        "code": "04320",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Brownie - Брауни",
-        "code": "01848",
-        "stock": 1,
-        "uom": "шт"
       }
     ],
     "staleStock": [
@@ -1720,70 +1720,70 @@
         "code": "00006",
         "stock": 3,
         "uom": "шт",
-        "stockDays": 584
+        "stockDays": 585
       },
       {
         "name": "HA-122 Мундштук алюминий 30 см",
         "code": "00897",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 579
+        "stockDays": 580
       },
       {
         "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
         "code": "00391",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 579
+        "stockDays": 580
       },
       {
         "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
         "code": "00403",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 579
+        "stockDays": 580
       },
       {
         "name": "Уголь ROCK CUBE 25mm 72 куб",
         "code": "2",
         "stock": 5,
         "uom": "шт",
-        "stockDays": 579
+        "stockDays": 580
       },
       {
         "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 574
+        "stockDays": 575
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 574
+        "stockDays": 575
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 574
+        "stockDays": 575
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 574
+        "stockDays": 575
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 574
+        "stockDays": 575
       }
     ],
     "outOfStock": [
@@ -1941,20 +1941,20 @@
   },
   "topProducts": [
     {
-      "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
-      "code": "04897",
-      "quantity": 93,
-      "sum": 32630,
-      "profit": 19606,
-      "margin": 60
-    },
-    {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
-      "quantity": 89,
-      "sum": 31195,
-      "profit": 18052,
+      "quantity": 92,
+      "sum": 32245,
+      "profit": 18688,
       "margin": 59
+    },
+    {
+      "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
+      "code": "04897",
+      "quantity": 88,
+      "sum": 30880,
+      "profit": 18596,
+      "margin": 60
     },
     {
       "name": "БПК POD-Система QWERTY Split 20000 Черника Малина Лёд",
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1464052,
-      "profit": 792541,
+      "sum": 1458030,
+      "profit": 789812,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21470,
-      "sum": 22972102,
-      "profit": 12036379,
-      "lastDemandDate": "2026-12-07 23:11:00.000"
+      "demandsCount": 21506,
+      "sum": 23010776,
+      "profit": 12057921,
+      "lastDemandDate": "2026-12-08 20:36:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
