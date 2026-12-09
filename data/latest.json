@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:12:00.828Z",
+  "updatedAt": "2026-12-09T19:56:50.383Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -41334
+        "count": 21,
+        "amount": 22352,
+        "movementAmount": -18982
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 82,
-        "amount": 85980,
-        "movementAmount": -227260
+        "count": 103,
+        "amount": 108332,
+        "movementAmount": -204909
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 300,
-        "amount": 349978,
-        "movementAmount": -1105740
+        "count": 321,
+        "amount": 372329,
+        "movementAmount": -1083388
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-09-10",
-      "quantity": 35,
-      "sum": 44506
+      "quantity": 7,
+      "sum": 6573
     },
     {
       "date": "2026-09-11",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-09",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 14,
+      "sum": 16512
     }
   ],
   "ordersTrend": [
@@ -1530,8 +1530,8 @@
     ]
   },
   "stock": {
-    "totalSkuCount": 4592,
-    "totalValueRub": 1526065,
+    "totalSkuCount": 4607,
+    "totalValueRub": 1673177,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1720,70 +1720,70 @@
         "code": "00006",
         "stock": 3,
         "uom": "шт",
-        "stockDays": 585
+        "stockDays": 586
       },
       {
         "name": "HA-122 Мундштук алюминий 30 см",
         "code": "00897",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 580
+        "stockDays": 581
       },
       {
         "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
         "code": "00391",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 580
+        "stockDays": 581
       },
       {
         "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
         "code": "00403",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 580
+        "stockDays": 581
       },
       {
         "name": "Уголь ROCK CUBE 25mm 72 куб",
         "code": "2",
         "stock": 5,
         "uom": "шт",
-        "stockDays": 580
+        "stockDays": 581
       },
       {
         "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 575
+        "stockDays": 576
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 575
+        "stockDays": 576
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 575
+        "stockDays": 576
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 575
+        "stockDays": 576
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 575
+        "stockDays": 576
       }
     ],
     "outOfStock": [
@@ -1825,6 +1825,11 @@
       {
         "name": "Набор Geekvape Aegis Boost 3 Teal Blue - Синий",
         "code": "05392",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape H45 Classic (Aegis Hero 3) Black - Черный",
+        "code": "04220",
         "stock": 0
       },
       {
@@ -1931,11 +1936,6 @@
         "name": "ЭДО POD Система PLONQ Meta Lite Серебристый",
         "code": "05237",
         "stock": 0
-      },
-      {
-        "name": "ЭДО POD Система PLONQ Meta Smart Серебристый",
-        "code": "05804",
-        "stock": 0
       }
     ]
   },
@@ -1943,17 +1943,17 @@
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
-      "quantity": 90,
-      "sum": 31545,
-      "profit": 18303,
+      "quantity": 89,
+      "sum": 31195,
+      "profit": 18110,
       "margin": 59
     },
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 87,
-      "sum": 30530,
-      "profit": 18394,
+      "quantity": 86,
+      "sum": 30180,
+      "profit": 18192,
       "margin": 60
     },
     {
@@ -1981,14 +1981,6 @@
       "margin": 60
     },
     {
-      "name": "БПК Картридж QWERTY Split 20000 Ежевика Питахайя",
-      "code": "05913",
-      "quantity": 9,
-      "sum": 10709,
-      "profit": 6444,
-      "margin": 60
-    },
-    {
       "name": "Картридж Vaporesso XROS COREX 3.0 (TOP FILL) 3мл. 0.6 Ом - 1шт",
       "code": "06454",
       "quantity": 29,
@@ -1997,19 +1989,11 @@
       "margin": 59
     },
     {
-      "name": "БПК Картридж QWERTY Split 20000 Арбуз Лайм",
-      "code": "05917",
+      "name": "БПК Картридж QWERTY Split 20000 Ежевика Питахайя",
+      "code": "05913",
       "quantity": 8,
-      "sum": 9559,
-      "profit": 5769,
-      "margin": 60
-    },
-    {
-      "name": "Картридж к многоразовой электронной системе, Модель VOOPOO VMATE V2, 0,7 Ом, 3 мл",
-      "code": "01473",
-      "quantity": 26,
-      "sum": 9100,
-      "profit": 5434,
+      "sum": 9499,
+      "profit": 5709,
       "margin": 60
     },
     {
@@ -2019,23 +2003,39 @@
       "sum": 8430,
       "profit": 4730,
       "margin": 56
+    },
+    {
+      "name": "ОС PAFOS 20.000 Двойное Яблоко / Double apple",
+      "code": "02307",
+      "quantity": 3,
+      "sum": 8430,
+      "profit": 4830,
+      "margin": 57
+    },
+    {
+      "name": "Картридж к многоразовой электронной системе, Модель VOOPOO VMATE V2, 0,7 Ом, 3 мл",
+      "code": "01473",
+      "quantity": 24,
+      "sum": 8400,
+      "profit": 5016,
+      "margin": 60
     }
   ],
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1471262,
-      "profit": 797447,
+      "sum": 1456675,
+      "profit": 789811,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21510,
-      "sum": 23013436,
-      "profit": 12059456,
-      "lastDemandDate": "2026-12-08 23:59:00.000"
+      "demandsCount": 21531,
+      "sum": 23035788,
+      "profit": 12071763,
+      "lastDemandDate": "2026-12-09 22:24:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
