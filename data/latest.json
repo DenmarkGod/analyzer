@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:38:42.411Z",
+  "updatedAt": "2026-12-09T03:12:00.828Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 36,
-        "amount": 38674,
-        "movementAmount": -5972
+        "count": 0,
+        "amount": 0,
+        "movementAmount": -41334
       },
       "orders": {
         "count": 0,
@@ -17,18 +17,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1453362,
+        "income": 1418361,
         "outcome": 0,
-        "balance": 7398535,
-        "todayMovement": 1453362,
-        "movement": 1453362
+        "balance": 7438836,
+        "todayMovement": 1418361,
+        "movement": 1418361
       }
     },
     "week": {
       "sales": {
-        "count": 78,
-        "amount": 83320,
-        "movementAmount": -229920
+        "count": 82,
+        "amount": 85980,
+        "movementAmount": -227260
       },
       "orders": {
         "count": 0,
@@ -36,18 +36,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1453362,
+        "income": 1418361,
         "outcome": 0,
-        "balance": 7398535,
-        "todayMovement": 1453362,
-        "movement": 1453362
+        "balance": 7438836,
+        "todayMovement": 1418361,
+        "movement": 1418361
       }
     },
     "month": {
       "sales": {
-        "count": 296,
-        "amount": 347318,
-        "movementAmount": -1108400
+        "count": 300,
+        "amount": 349978,
+        "movementAmount": -1105740
       },
       "orders": {
         "count": 0,
@@ -55,20 +55,15 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1453362,
+        "income": 1418361,
         "outcome": 0,
-        "balance": 7398535,
-        "todayMovement": 1453362,
-        "movement": 1453362
+        "balance": 7438836,
+        "todayMovement": 1418361,
+        "movement": 1418361
       }
     }
   },
   "salesTrend": [
-    {
-      "date": "2026-09-09",
-      "quantity": 18,
-      "sum": 11862
-    },
     {
       "date": "2026-09-10",
       "quantity": 35,
@@ -516,16 +511,16 @@
     },
     {
       "date": "2026-12-08",
-      "quantity": 21,
-      "sum": 21375
+      "quantity": 40,
+      "sum": 41334
+    },
+    {
+      "date": "2026-12-09",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "ordersTrend": [
-    {
-      "date": "2026-09-09",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-09-10",
       "quantity": 0,
@@ -975,18 +970,17 @@
       "date": "2026-12-08",
       "quantity": 0,
       "sum": 0
+    },
+    {
+      "date": "2026-12-09",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "moneyTrend": {
-    "creditTotal": 17005326,
+    "creditTotal": 17045627,
     "debitTotal": 9606791,
     "series": [
-      {
-        "date": "2026-09-09",
-        "credit": 19969,
-        "debit": 0,
-        "balance": 19969
-      },
       {
         "date": "2026-09-10",
         "credit": 0,
@@ -1526,12 +1520,18 @@
         "credit": 0,
         "debit": 0,
         "balance": 0
+      },
+      {
+        "date": "2026-12-09",
+        "credit": 40301,
+        "debit": 0,
+        "balance": 40301
       }
     ]
   },
   "stock": {
     "totalSkuCount": 4592,
-    "totalValueRub": 1529832,
+    "totalValueRub": 1526065,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1943,17 +1943,17 @@
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
-      "quantity": 92,
-      "sum": 32245,
-      "profit": 18688,
+      "quantity": 90,
+      "sum": 31545,
+      "profit": 18303,
       "margin": 59
     },
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 88,
-      "sum": 30880,
-      "profit": 18596,
+      "quantity": 87,
+      "sum": 30530,
+      "profit": 18394,
       "margin": 60
     },
     {
@@ -1997,6 +1997,14 @@
       "margin": 59
     },
     {
+      "name": "БПК Картридж QWERTY Split 20000 Арбуз Лайм",
+      "code": "05917",
+      "quantity": 8,
+      "sum": 9559,
+      "profit": 5769,
+      "margin": 60
+    },
+    {
       "name": "Картридж к многоразовой электронной системе, Модель VOOPOO VMATE V2, 0,7 Ом, 3 мл",
       "code": "01473",
       "quantity": 26,
@@ -2011,31 +2019,23 @@
       "sum": 8430,
       "profit": 4730,
       "margin": 56
-    },
-    {
-      "name": "БПК Картридж QWERTY Split 20000 Арбуз Лайм",
-      "code": "05917",
-      "quantity": 7,
-      "sum": 8349,
-      "profit": 5024,
-      "margin": 60
     }
   ],
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1458030,
-      "profit": 789812,
+      "sum": 1471262,
+      "profit": 797447,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21506,
-      "sum": 23010776,
-      "profit": 12057921,
-      "lastDemandDate": "2026-12-08 20:36:00.000"
+      "demandsCount": 21510,
+      "sum": 23013436,
+      "profit": 12059456,
+      "lastDemandDate": "2026-12-08 23:59:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
