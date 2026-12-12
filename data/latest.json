@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:52:14.925Z",
+  "updatedAt": "2026-12-12T05:04:06.804Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 3,
-        "amount": 3635,
-        "movementAmount": -56345
+        "count": 1,
+        "amount": 110,
+        "movementAmount": -53233
       },
       "orders": {
         "count": 0,
@@ -17,18 +17,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1400371,
+        "income": 1385679,
         "outcome": 0,
-        "balance": 7519460,
-        "todayMovement": 1400371,
-        "movement": 1400371
+        "balance": 7571576,
+        "todayMovement": 1385679,
+        "movement": 1385679
       }
     },
     "week": {
       "sales": {
-        "count": 163,
-        "amount": 172307,
-        "movementAmount": -140934
+        "count": 208,
+        "amount": 222124,
+        "movementAmount": -91116
       },
       "orders": {
         "count": 0,
@@ -36,18 +36,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1400371,
+        "income": 1385679,
         "outcome": 0,
-        "balance": 7519460,
-        "todayMovement": 1400371,
-        "movement": 1400371
+        "balance": 7571576,
+        "todayMovement": 1385679,
+        "movement": 1385679
       }
     },
     "month": {
       "sales": {
-        "count": 381,
-        "amount": 436304,
-        "movementAmount": -1019413
+        "count": 426,
+        "amount": 486122,
+        "movementAmount": -969595
       },
       "orders": {
         "count": 0,
@@ -55,20 +55,15 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1400371,
+        "income": 1385679,
         "outcome": 0,
-        "balance": 7519460,
-        "todayMovement": 1400371,
-        "movement": 1400371
+        "balance": 7571576,
+        "todayMovement": 1385679,
+        "movement": 1385679
       }
     }
   },
   "salesTrend": [
-    {
-      "date": "2026-09-12",
-      "quantity": 39,
-      "sum": 33100
-    },
     {
       "date": "2026-09-13",
       "quantity": 40,
@@ -516,16 +511,16 @@
     },
     {
       "date": "2026-12-11",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 47,
+      "sum": 53343
+    },
+    {
+      "date": "2026-12-12",
+      "quantity": 1,
+      "sum": 110
     }
   ],
   "ordersTrend": [
-    {
-      "date": "2026-09-12",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-09-13",
       "quantity": 0,
@@ -975,23 +970,22 @@
       "date": "2026-12-11",
       "quantity": 0,
       "sum": 0
+    },
+    {
+      "date": "2026-12-12",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "moneyTrend": {
-    "creditTotal": 17126251,
+    "creditTotal": 17178367,
     "debitTotal": 9606791,
     "series": [
       {
-        "date": "2026-09-12",
+        "date": "2026-09-13",
         "credit": 0,
         "debit": 0,
         "balance": 0
-      },
-      {
-        "date": "2026-09-13",
-        "credit": 32150,
-        "debit": 0,
-        "balance": 32150
       },
       {
         "date": "2026-09-14",
@@ -1526,34 +1520,449 @@
         "credit": 0,
         "debit": 0,
         "balance": 0
+      },
+      {
+        "date": "2026-12-12",
+        "credit": 52116,
+        "debit": 0,
+        "balance": 52116
       }
     ]
   },
-  "stock": null,
+  "stock": {
+    "totalSkuCount": 4607,
+    "totalValueRub": 1594471,
+    "lowStock": [
+      {
+        "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
+        "code": "05301",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой NUM Ням со вкусом Гибискус Черная смородина Малина",
+        "code": "05318",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой NUM Ням со вкусом Киви Маракуйя",
+        "code": "05317",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой NUM Ням со вкусом Клубника Киви Гранат",
+        "code": "05319",
+        "stock": -3,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой NUM Ням со вкусом Клубничная Фруттелла",
+        "code": "05308",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой NUM Ням со вкусом Клубничный Чупа-чупс",
+        "code": "05303",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой NUM Ням со вкусом Мандарин Кумкват",
+        "code": "05316",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой NUM Ням со вкусом Ореховый Латте",
+        "code": "05305",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой OffLine со вкусом Фруктовый чай",
+        "code": "04335",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Арбузный Рондо",
+        "code": "03810",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Виноград — Чёрная смородина",
+        "code": "03811",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Вишня — Лайм",
+        "code": "03813",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Грейпфрут — Кактус",
+        "code": "03814",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Земляника — Драгонфрут",
+        "code": "03816",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Киви — Малина",
+        "code": "03817",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Клубника — Маракуйя",
+        "code": "03818",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Клубника — Персик",
+        "code": "03819",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Манго — Малина",
+        "code": "03824",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Морс",
+        "code": "03827",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Персик — Ананас — Манго",
+        "code": "03828",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Синяя Малина",
+        "code": "03829",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Скандик — Лесные ягоды",
+        "code": "03830",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Скитлс",
+        "code": "03831",
+        "stock": -1,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой PickMe со вкусом Ягодный Тик-Так",
+        "code": "03836",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "(MT) Black Burn 25гр Limited Алматинская халва штрихкод",
+        "code": "06027",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр After8 - Шоколад мята",
+        "code": "01852",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Almond Icecream - Миндальное мороженое",
+        "code": "01853",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Ananas Shock - Кислый ананас",
+        "code": "01474",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Barberry Shock - Кислый барбарис",
+        "code": "04202",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр BlackBerry Lemonade - Ежевичный лимонад",
+        "code": "01477",
+        "stock": 0,
+        "uom": "шт"
+      }
+    ],
+    "staleStock": [
+      {
+        "name": "Трубка Шар \"Есть че?\" 15 см Тёмно-зеленая",
+        "code": "00006",
+        "stock": 3,
+        "uom": "шт",
+        "stockDays": 588
+      },
+      {
+        "name": "HA-122 Мундштук алюминий 30 см",
+        "code": "00897",
+        "stock": 1,
+        "uom": "шт",
+        "stockDays": 583
+      },
+      {
+        "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
+        "code": "00391",
+        "stock": 2,
+        "uom": "шт",
+        "stockDays": 583
+      },
+      {
+        "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
+        "code": "00403",
+        "stock": 1,
+        "uom": "шт",
+        "stockDays": 583
+      },
+      {
+        "name": "Уголь ROCK CUBE 25mm 72 куб",
+        "code": "2",
+        "stock": 5,
+        "uom": "шт",
+        "stockDays": 583
+      },
+      {
+        "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
+        "code": "01129",
+        "stock": 2,
+        "uom": "шт",
+        "stockDays": 578
+      },
+      {
+        "name": "Табак DARKSIDE SHOT Альпийский 30g",
+        "code": "01088",
+        "stock": 1,
+        "uom": "шт",
+        "stockDays": 578
+      },
+      {
+        "name": "Табак DARKSIDE SHOT Балтийский 30g",
+        "code": "01097",
+        "stock": 1,
+        "uom": "шт",
+        "stockDays": 578
+      },
+      {
+        "name": "Табак DARKSIDE SHOT Волжский 30g",
+        "code": "01110",
+        "stock": 1,
+        "uom": "шт",
+        "stockDays": 578
+      },
+      {
+        "name": "Табак DARKSIDE SHOT Кубанский 30g",
+        "code": "01118",
+        "stock": 1,
+        "uom": "шт",
+        "stockDays": 578
+      }
+    ],
+    "outOfStock": [
+      {
+        "name": "POD Система GEEK VAPE Aegis Boost III Midnight Gold",
+        "code": "06176",
+        "stock": 0
+      },
+      {
+        "name": "POD Система GEEK VAPE Aegis Boost III Rainbow Purple",
+        "code": "06177",
+        "stock": 0
+      },
+      {
+        "name": "POD Система GEEK VAPE Aegis Boost III Sunset Red",
+        "code": "06178",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Boost 3 Black - Черный",
+        "code": "05391",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Boost 3 Midnight Gold - Золотой",
+        "code": "05815",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Boost 3 Silver - Серый",
+        "code": "04332",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Boost 3 Sunset Red - Красный закат",
+        "code": "05816",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Boost 3 Teal Blue - Синий",
+        "code": "05392",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape H45 Classic (Aegis Hero 3) Black - Черный",
+        "code": "04220",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape H45 Classic (Aegis Hero 3) Blue - Синий",
+        "code": "06024",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape H45 Classic (Aegis Hero 3) Grey - Серый",
+        "code": "05394",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape H45 Classic (Aegis Hero 3) World Edition Aurora Purple - Фиолетовый",
+        "code": "05760",
+        "stock": 0
+      },
+      {
+        "name": "6 Набор Geekvape Aegis Hero 5 Fizzy Red - Красный градиент",
+        "code": "06223",
+        "stock": 0
+      },
+      {
+        "name": "POD Система GEEKVAPE Aegis Hero 5 Blaze Red",
+        "code": "04442",
+        "stock": 0
+      },
+      {
+        "name": "POD Система GEEKVAPE Aegis Hero 5 Turbo Blue",
+        "code": "04224",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Hero 5 Iron Black - Черный",
+        "code": "05395",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Hero 5 Racing Green - Зеленый",
+        "code": "04660",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Hero 5 Red and White - Красно-белый",
+        "code": "05944",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Hero 5 Steel Silver - Стальной",
+        "code": "04883",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Hero 5 Vibe Green - Салатово-зеленый",
+        "code": "06224",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Hero Q Black - Черный",
+        "code": "03239",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Hero Q Green - Зеленый (камуфляж)",
+        "code": "03240",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Nano 2 Moon Gray - Серый",
+        "code": "03241",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Nano 2 Polar Silver - Серебряный",
+        "code": "03242",
+        "stock": 0
+      },
+      {
+        "name": "Набор Geekvape Aegis Nano 2 Sunset Yellow - Желтый",
+        "code": "03243",
+        "stock": 0
+      },
+      {
+        "name": "POD Система GEEK VAPE Sonder Q2 Fizzy Peach",
+        "code": "06179",
+        "stock": 0
+      },
+      {
+        "name": "POD Система GEEK VAPE Sonder Q2 Metallic Purple",
+        "code": "06180",
+        "stock": 0
+      },
+      {
+        "name": "POD Система GEEK VAPE Sonder Q2 Midnight Black",
+        "code": "06181",
+        "stock": 0
+      },
+      {
+        "name": "POD Система GEEK VAPE Sonder Q2 Rocket Silver",
+        "code": "06182",
+        "stock": 0
+      },
+      {
+        "name": "ЭДО POD Система PLONQ Meta Lite Серебристый",
+        "code": "05237",
+        "stock": 0
+      }
+    ]
+  },
   "topProducts": [
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
       "quantity": 88,
       "sum": 30845,
-      "profit": 17947,
+      "profit": 18019,
       "margin": 59
     },
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 84,
-      "sum": 29480,
-      "profit": 17788,
+      "quantity": 85,
+      "sum": 29830,
+      "profit": 17990,
       "margin": 60
     },
     {
       "name": "БПК POD-Система QWERTY Split 20000 Черника Малина Лёд",
       "code": "05903",
-      "quantity": 7,
-      "sum": 13650,
-      "profit": 8440,
-      "margin": 62
+      "quantity": 8,
+      "sum": 15405,
+      "profit": 9455,
+      "margin": 61
     },
     {
       "name": "Картридж Vaporesso XROS 0.6 Ом 2мл (Corex 3.0-B)",
@@ -1580,6 +1989,14 @@
       "margin": 59
     },
     {
+      "name": "БПК Картридж QWERTY Split 20000 Алоэ Виноград",
+      "code": "05915",
+      "quantity": 8,
+      "sum": 9680,
+      "profit": 5880,
+      "margin": 61
+    },
+    {
       "name": "БПК Картридж QWERTY Split 20000 Ежевика Питахайя",
       "code": "05913",
       "quantity": 8,
@@ -1596,14 +2013,6 @@
       "margin": 60
     },
     {
-      "name": "БПК Картридж QWERTY Split 20000 Алоэ Виноград",
-      "code": "05915",
-      "quantity": 7,
-      "sum": 8470,
-      "profit": 5145,
-      "margin": 61
-    },
-    {
       "name": "ОС PAFOS 20.000 Грейпфрут / Grapefruit",
       "code": "03321",
       "quantity": 3,
@@ -1615,25 +2024,25 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1452781,
-      "profit": 786801,
+      "sum": 1436778,
+      "profit": 776291,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21592,
-      "sum": 23101320,
-      "profit": 12106481,
-      "lastDemandDate": "2026-12-11 11:52:00.000"
+      "demandsCount": 21635,
+      "sum": 23147770,
+      "profit": 12130668,
+      "lastDemandDate": "2026-12-12 02:38:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
-      "demandsCount": 0,
-      "sum": 0,
-      "profit": 0,
-      "lastDemandDate": null
+      "demandsCount": 1,
+      "sum": 1810,
+      "profit": 835,
+      "lastDemandDate": "2026-12-11 19:28:00.000"
     },
     {
       "name": "BURN",
@@ -1692,7 +2101,5 @@
       "lastDemandDate": null
     }
   ],
-  "warnings": [
-    "Остатки: fetch failed"
-  ]
+  "warnings": []
 }
