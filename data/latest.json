@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:40:48.029Z",
+  "updatedAt": "2026-12-16T23:44:38.786Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 27,
-        "amount": 32535,
-        "movementAmount": -39524
+        "count": 0,
+        "amount": 0,
+        "movementAmount": -51585
       },
       "orders": {
         "count": 0,
@@ -17,18 +17,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1348891,
+        "income": 1398528,
         "outcome": 0,
-        "balance": 7766232,
-        "todayMovement": 1348891,
-        "movement": 1348891
+        "balance": 7815869,
+        "todayMovement": 1398528,
+        "movement": 1398528
       }
     },
     "week": {
       "sales": {
-        "count": 136,
-        "amount": 168000,
-        "movementAmount": -139037
+        "count": 150,
+        "amount": 187050,
+        "movementAmount": -119987
       },
       "orders": {
         "count": 0,
@@ -36,18 +36,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1348891,
+        "income": 1398528,
         "outcome": 0,
-        "balance": 7766232,
-        "todayMovement": 1348891,
-        "movement": 1348891
+        "balance": 7815869,
+        "todayMovement": 1398528,
+        "movement": 1398528
       }
     },
     "month": {
       "sales": {
-        "count": 639,
-        "amount": 739035,
-        "movementAmount": -716682
+        "count": 653,
+        "amount": 758085,
+        "movementAmount": -697632
       },
       "orders": {
         "count": 0,
@@ -55,19 +55,19 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1348891,
+        "income": 1398528,
         "outcome": 0,
-        "balance": 7766232,
-        "todayMovement": 1348891,
-        "movement": 1348891
+        "balance": 7815869,
+        "todayMovement": 1398528,
+        "movement": 1398528
       }
     }
   },
   "salesTrend": [
     {
       "date": "2026-09-17",
-      "quantity": 14,
-      "sum": 10314
+      "quantity": 0,
+      "sum": 0
     },
     {
       "date": "2026-09-18",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-16",
-      "quantity": 15,
-      "sum": 19496
+      "quantity": 41,
+      "sum": 51585
     }
   ],
   "ordersTrend": [
@@ -978,7 +978,7 @@
     }
   ],
   "moneyTrend": {
-    "creditTotal": 17373023,
+    "creditTotal": 17422660,
     "debitTotal": 9606791,
     "series": [
       {
@@ -1523,15 +1523,15 @@
       },
       {
         "date": "2026-12-16",
-        "credit": 0,
+        "credit": 49637,
         "debit": 0,
-        "balance": 0
+        "balance": 49637
       }
     ]
   },
   "stock": {
     "totalSkuCount": 4617,
-    "totalValueRub": 1566758,
+    "totalValueRub": 1556592,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1684,6 +1684,12 @@
         "uom": "шт"
       },
       {
+        "name": "Ароматизатор пищевой PickMe со вкусом Ягоды асаи",
+        "code": "03837",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
         "name": "(MT) Black Burn 25гр Limited Алматинская халва штрихкод",
         "code": "06027",
         "stock": 0,
@@ -1705,12 +1711,6 @@
         "name": "(МТ) Black Burn 25гр Ananas Shock - Кислый ананас",
         "code": "01474",
         "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Apple Shock - Кислое зелёное яблоко",
-        "code": "04200",
-        "stock": 1,
         "uom": "шт"
       }
     ],
@@ -1943,25 +1943,25 @@
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 81,
-      "sum": 28430,
-      "profit": 17034,
+      "quantity": 88,
+      "sum": 30880,
+      "profit": 18448,
       "margin": 60
     },
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
-      "quantity": 78,
-      "sum": 27345,
-      "profit": 15949,
+      "quantity": 73,
+      "sum": 25595,
+      "profit": 14914,
       "margin": 59
     },
     {
       "name": "БПК Картридж QWERTY Split 20000 Алоэ Виноград",
       "code": "05915",
-      "quantity": 11,
-      "sum": 13189,
-      "profit": 7984,
+      "quantity": 10,
+      "sum": 11979,
+      "profit": 7249,
       "margin": 61
     },
     {
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1424367,
-      "profit": 769431,
+      "sum": 1441752,
+      "profit": 779577,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21848,
-      "sum": 23400683,
-      "profit": 12268287,
-      "lastDemandDate": "2026-12-16 19:39:00.000"
+      "demandsCount": 21862,
+      "sum": 23419733,
+      "profit": 12279602,
+      "lastDemandDate": "2026-12-16 22:34:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
