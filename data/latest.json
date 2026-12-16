@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:53:29.175Z",
+  "updatedAt": "2026-12-16T16:40:48.029Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -72059
+        "count": 27,
+        "amount": 32535,
+        "movementAmount": -39524
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 109,
-        "amount": 135465,
-        "movementAmount": -171572
+        "count": 136,
+        "amount": 168000,
+        "movementAmount": -139037
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 612,
-        "amount": 706500,
-        "movementAmount": -749217
+        "count": 639,
+        "amount": 739035,
+        "movementAmount": -716682
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-09-17",
-      "quantity": 26,
-      "sum": 22798
+      "quantity": 14,
+      "sum": 10314
     },
     {
       "date": "2026-09-18",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-16",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 15,
+      "sum": 19496
     }
   ],
   "ordersTrend": [
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4617,
-    "totalValueRub": 1584880,
+    "totalValueRub": 1566758,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1720,70 +1720,70 @@
         "code": "00006",
         "stock": 3,
         "uom": "шт",
-        "stockDays": 592
+        "stockDays": 593
       },
       {
         "name": "HA-122 Мундштук алюминий 30 см",
         "code": "00897",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 587
+        "stockDays": 588
       },
       {
         "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
         "code": "00391",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 587
+        "stockDays": 588
       },
       {
         "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
         "code": "00403",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 587
+        "stockDays": 588
       },
       {
         "name": "Уголь ROCK CUBE 25mm 72 куб",
         "code": "2",
         "stock": 5,
         "uom": "шт",
-        "stockDays": 587
+        "stockDays": 588
       },
       {
         "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 582
+        "stockDays": 583
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 582
+        "stockDays": 583
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 582
+        "stockDays": 583
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 582
+        "stockDays": 583
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 582
+        "stockDays": 583
       }
     ],
     "outOfStock": [
@@ -1959,10 +1959,18 @@
     {
       "name": "БПК Картридж QWERTY Split 20000 Алоэ Виноград",
       "code": "05915",
-      "quantity": 10,
-      "sum": 11979,
-      "profit": 7239,
-      "margin": 60
+      "quantity": 11,
+      "sum": 13189,
+      "profit": 7984,
+      "margin": 61
+    },
+    {
+      "name": "Картридж Vaporesso XROS 0.6 Ом 3мл - 1шт",
+      "code": "03136",
+      "quantity": 33,
+      "sum": 11550,
+      "profit": 6831,
+      "margin": 59
     },
     {
       "name": "Картридж Vaporesso XROS 0.6 Ом 2мл (Corex 3.0-B)",
@@ -1973,11 +1981,11 @@
       "margin": 61
     },
     {
-      "name": "Картридж Vaporesso XROS 0.6 Ом 3мл - 1шт",
-      "code": "03136",
-      "quantity": 31,
-      "sum": 10850,
-      "profit": 6417,
+      "name": "БПК Картридж QWERTY Split 20000 Ананас Питахайя",
+      "code": "05918",
+      "quantity": 9,
+      "sum": 10527,
+      "profit": 6252,
       "margin": 59
     },
     {
@@ -2005,14 +2013,6 @@
       "margin": 60
     },
     {
-      "name": "БПК Картридж QWERTY Split 20000 Ананас Питахайя",
-      "code": "05918",
-      "quantity": 8,
-      "sum": 9317,
-      "profit": 5517,
-      "margin": 59
-    },
-    {
       "name": "ОС PAFOS 20.000 Грейпфрут / Grapefruit",
       "code": "03321",
       "quantity": 3,
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1419428,
-      "profit": 765417,
+      "sum": 1424367,
+      "profit": 769431,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21821,
-      "sum": 23368148,
-      "profit": 12250579,
-      "lastDemandDate": "2026-12-15 22:51:00.000"
+      "demandsCount": 21848,
+      "sum": 23400683,
+      "profit": 12268287,
+      "lastDemandDate": "2026-12-16 19:39:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
