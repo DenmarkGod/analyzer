@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:44:38.786Z",
+  "updatedAt": "2026-12-17T04:38:10.938Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -64,11 +64,6 @@
     }
   },
   "salesTrend": [
-    {
-      "date": "2026-09-17",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-09-18",
       "quantity": 56,
@@ -518,14 +513,14 @@
       "date": "2026-12-16",
       "quantity": 41,
       "sum": 51585
+    },
+    {
+      "date": "2026-12-17",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "ordersTrend": [
-    {
-      "date": "2026-09-17",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-09-18",
       "quantity": 0,
@@ -975,6 +970,11 @@
       "date": "2026-12-16",
       "quantity": 0,
       "sum": 0
+    },
+    {
+      "date": "2026-12-17",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "moneyTrend": {
@@ -982,16 +982,10 @@
     "debitTotal": 9606791,
     "series": [
       {
-        "date": "2026-09-17",
+        "date": "2026-09-18",
         "credit": 0,
         "debit": 0,
         "balance": 0
-      },
-      {
-        "date": "2026-09-18",
-        "credit": 22228,
-        "debit": 0,
-        "balance": 22228
       },
       {
         "date": "2026-09-19",
@@ -1526,11 +1520,17 @@
         "credit": 49637,
         "debit": 0,
         "balance": 49637
+      },
+      {
+        "date": "2026-12-17",
+        "credit": 0,
+        "debit": 0,
+        "balance": 0
       }
     ]
   },
   "stock": {
-    "totalSkuCount": 4617,
+    "totalSkuCount": 4626,
     "totalValueRub": 1556592,
     "lowStock": [
       {
