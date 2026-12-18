@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:54:03.259Z",
+  "updatedAt": "2026-12-18T11:57:47.900Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -45378
+        "count": 12,
+        "amount": 15644,
+        "movementAmount": -29734
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 186,
-        "amount": 232428,
-        "movementAmount": -74609
+        "count": 198,
+        "amount": 248072,
+        "movementAmount": -58966
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 689,
-        "amount": 803463,
-        "movementAmount": -652254
+        "count": 701,
+        "amount": 819106,
+        "movementAmount": -636611
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-09-19",
-      "quantity": 23,
-      "sum": 27703
+      "quantity": 21,
+      "sum": 25943
     },
     {
       "date": "2026-09-20",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-18",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 6,
+      "sum": 6683
     }
   ],
   "ordersTrend": [
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4626,
-    "totalValueRub": 1533583,
+    "totalValueRub": 1526611,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1548,7 +1548,7 @@
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Киви Маракуйя",
         "code": "05317",
-        "stock": 1,
+        "stock": 0,
         "uom": "шт"
       },
       {
@@ -1720,70 +1720,70 @@
         "code": "00006",
         "stock": 3,
         "uom": "шт",
-        "stockDays": 594
+        "stockDays": 595
       },
       {
         "name": "HA-122 Мундштук алюминий 30 см",
         "code": "00897",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 589
+        "stockDays": 590
       },
       {
         "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
         "code": "00391",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 589
+        "stockDays": 590
       },
       {
         "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
         "code": "00403",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 589
+        "stockDays": 590
       },
       {
         "name": "Уголь ROCK CUBE 25mm 72 куб",
         "code": "2",
         "stock": 5,
         "uom": "шт",
-        "stockDays": 589
+        "stockDays": 590
       },
       {
         "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 584
+        "stockDays": 585
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 584
+        "stockDays": 585
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 584
+        "stockDays": 585
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 584
+        "stockDays": 585
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 584
+        "stockDays": 585
       }
     ],
     "outOfStock": [
@@ -1951,9 +1951,9 @@
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
-      "quantity": 72,
-      "sum": 25200,
-      "profit": 14662,
+      "quantity": 74,
+      "sum": 25900,
+      "profit": 15076,
       "margin": 59
     },
     {
@@ -1967,9 +1967,9 @@
     {
       "name": "Картридж Vaporesso XROS 0.6 Ом 2мл (Corex 3.0-B)",
       "code": "05376",
-      "quantity": 32,
-      "sum": 11250,
-      "profit": 6834,
+      "quantity": 31,
+      "sum": 10900,
+      "profit": 6622,
       "margin": 61
     },
     {
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1441670,
-      "profit": 782090,
+      "sum": 1445270,
+      "profit": 783786,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21898,
-      "sum": 23465111,
-      "profit": 12305111,
-      "lastDemandDate": "2026-12-17 22:04:00.000"
+      "demandsCount": 21910,
+      "sum": 23480755,
+      "profit": 12313783,
+      "lastDemandDate": "2026-12-18 14:21:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
