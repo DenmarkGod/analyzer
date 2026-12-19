@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:30:05.535Z",
+  "updatedAt": "2026-12-19T20:51:50.748Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 32,
-        "amount": 35241,
-        "movementAmount": -23484
+        "count": 44,
+        "amount": 48997,
+        "movementAmount": -9728
       },
       "orders": {
         "count": 0,
@@ -17,18 +17,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1371811,
+        "income": 1414314,
         "outcome": 0,
-        "balance": 7900305,
-        "todayMovement": 1371811,
-        "movement": 1371811
+        "balance": 7942808,
+        "todayMovement": 1414314,
+        "movement": 1414314
       }
     },
     "week": {
       "sales": {
-        "count": 264,
-        "amount": 326395,
-        "movementAmount": 19357
+        "count": 276,
+        "amount": 340151,
+        "movementAmount": 33113
       },
       "orders": {
         "count": 0,
@@ -36,18 +36,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1371811,
+        "income": 1414314,
         "outcome": 0,
-        "balance": 7900305,
-        "todayMovement": 1371811,
-        "movement": 1371811
+        "balance": 7942808,
+        "todayMovement": 1414314,
+        "movement": 1414314
       }
     },
     "month": {
       "sales": {
-        "count": 767,
-        "amount": 897429,
-        "movementAmount": -558288
+        "count": 779,
+        "amount": 911185,
+        "movementAmount": -544532
       },
       "orders": {
         "count": 0,
@@ -55,19 +55,19 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1371811,
+        "income": 1414314,
         "outcome": 0,
-        "balance": 7900305,
-        "todayMovement": 1371811,
-        "movement": 1371811
+        "balance": 7942808,
+        "todayMovement": 1414314,
+        "movement": 1414314
       }
     }
   },
   "salesTrend": [
     {
       "date": "2026-09-20",
-      "quantity": 13,
-      "sum": 13847
+      "quantity": 4,
+      "sum": 5305
     },
     {
       "date": "2026-09-21",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-19",
-      "quantity": 15,
-      "sum": 19815
+      "quantity": 36,
+      "sum": 38144
     }
   ],
   "ordersTrend": [
@@ -978,7 +978,7 @@
     }
   ],
   "moneyTrend": {
-    "creditTotal": 17507097,
+    "creditTotal": 17549599,
     "debitTotal": 9606791,
     "series": [
       {
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4626,
-    "totalValueRub": 1520914,
+    "totalValueRub": 1514943,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1943,9 +1943,9 @@
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 88,
-      "sum": 30880,
-      "profit": 17856,
+      "quantity": 87,
+      "sum": 30530,
+      "profit": 17654,
       "margin": 58
     },
     {
@@ -1999,9 +1999,9 @@
     {
       "name": "Картридж к многоразовой электронной системе, Модель VOOPOO VMATE V2, 0,7 Ом, 3 мл",
       "code": "01473",
-      "quantity": 27,
-      "sum": 9450,
-      "profit": 5646,
+      "quantity": 26,
+      "sum": 9100,
+      "profit": 5438,
       "margin": 60
     },
     {
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1468095,
-      "profit": 796229,
+      "sum": 1465486,
+      "profit": 793172,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21976,
-      "sum": 23559078,
-      "profit": 12356268,
-      "lastDemandDate": "2026-12-19 19:19:00.000"
+      "demandsCount": 21988,
+      "sum": 23572834,
+      "profit": 12364054,
+      "lastDemandDate": "2026-12-19 22:19:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
