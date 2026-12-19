@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:34:46.193Z",
+  "updatedAt": "2026-12-19T03:50:11.299Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -64,11 +64,6 @@
     }
   },
   "salesTrend": [
-    {
-      "date": "2026-09-19",
-      "quantity": 1,
-      "sum": 370
-    },
     {
       "date": "2026-09-20",
       "quantity": 26,
@@ -516,16 +511,16 @@
     },
     {
       "date": "2026-12-18",
-      "quantity": 43,
-      "sum": 56986
+      "quantity": 46,
+      "sum": 58726
+    },
+    {
+      "date": "2026-12-19",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "ordersTrend": [
-    {
-      "date": "2026-09-19",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-09-20",
       "quantity": 0,
@@ -975,6 +970,11 @@
       "date": "2026-12-18",
       "quantity": 0,
       "sum": 0
+    },
+    {
+      "date": "2026-12-19",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "moneyTrend": {
@@ -982,16 +982,10 @@
     "debitTotal": 9606791,
     "series": [
       {
-        "date": "2026-09-19",
-        "credit": 0,
-        "debit": 0,
-        "balance": 0
-      },
-      {
         "date": "2026-09-20",
-        "credit": 56010,
+        "credit": 29292,
         "debit": 0,
-        "balance": 56010
+        "balance": 29292
       },
       {
         "date": "2026-09-21",
@@ -1523,9 +1517,15 @@
       },
       {
         "date": "2026-12-18",
-        "credit": 43659,
+        "credit": 84436,
         "debit": 0,
-        "balance": 43659
+        "balance": 84436
+      },
+      {
+        "date": "2026-12-19",
+        "credit": 0,
+        "debit": 0,
+        "balance": 0
       }
     ]
   },
@@ -1959,9 +1959,9 @@
     {
       "name": "Картридж Vaporesso XROS 0.6 Ом 3мл - 1шт",
       "code": "03136",
-      "quantity": 39,
-      "sum": 13580,
-      "profit": 8003,
+      "quantity": 40,
+      "sum": 13930,
+      "profit": 8210,
       "margin": 59
     },
     {
@@ -2024,8 +2024,8 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1461123,
-      "profit": 792252,
+      "sum": 1460734,
+      "profit": 792001,
       "margin": 54
     }
   ],
