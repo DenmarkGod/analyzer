@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:51:50.748Z",
+  "updatedAt": "2026-12-20T03:38:04.327Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 44,
-        "amount": 48997,
-        "movementAmount": -9728
+        "count": 0,
+        "amount": 0,
+        "movementAmount": -48997
       },
       "orders": {
         "count": 0,
@@ -17,11 +17,11 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1414314,
+        "income": 1378991,
         "outcome": 0,
         "balance": 7942808,
-        "todayMovement": 1414314,
-        "movement": 1414314
+        "todayMovement": 1378991,
+        "movement": 1378991
       }
     },
     "week": {
@@ -36,11 +36,11 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1414314,
+        "income": 1378991,
         "outcome": 0,
         "balance": 7942808,
-        "todayMovement": 1414314,
-        "movement": 1414314
+        "todayMovement": 1378991,
+        "movement": 1378991
       }
     },
     "month": {
@@ -55,20 +55,15 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1414314,
+        "income": 1378991,
         "outcome": 0,
         "balance": 7942808,
-        "todayMovement": 1414314,
-        "movement": 1414314
+        "todayMovement": 1378991,
+        "movement": 1378991
       }
     }
   },
   "salesTrend": [
-    {
-      "date": "2026-09-20",
-      "quantity": 4,
-      "sum": 5305
-    },
     {
       "date": "2026-09-21",
       "quantity": 36,
@@ -516,16 +511,16 @@
     },
     {
       "date": "2026-12-19",
-      "quantity": 36,
-      "sum": 38144
+      "quantity": 44,
+      "sum": 48997
+    },
+    {
+      "date": "2026-12-20",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "ordersTrend": [
-    {
-      "date": "2026-09-20",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-09-21",
       "quantity": 0,
@@ -975,18 +970,17 @@
       "date": "2026-12-19",
       "quantity": 0,
       "sum": 0
+    },
+    {
+      "date": "2026-12-20",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "moneyTrend": {
     "creditTotal": 17549599,
     "debitTotal": 9606791,
     "series": [
-      {
-        "date": "2026-09-20",
-        "credit": 29292,
-        "debit": 0,
-        "balance": 29292
-      },
       {
         "date": "2026-09-21",
         "credit": 37553,
@@ -1523,6 +1517,12 @@
       },
       {
         "date": "2026-12-19",
+        "credit": 42502,
+        "debit": 0,
+        "balance": 42502
+      },
+      {
+        "date": "2026-12-20",
         "credit": 0,
         "debit": 0,
         "balance": 0
@@ -1943,9 +1943,9 @@
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 87,
-      "sum": 30530,
-      "profit": 17654,
+      "quantity": 89,
+      "sum": 31230,
+      "profit": 18058,
       "margin": 58
     },
     {
@@ -1959,9 +1959,9 @@
     {
       "name": "Картридж Vaporesso XROS 0.6 Ом 3мл - 1шт",
       "code": "03136",
-      "quantity": 40,
-      "sum": 13930,
-      "profit": 8210,
+      "quantity": 41,
+      "sum": 14280,
+      "profit": 8417,
       "margin": 59
     },
     {
@@ -1999,9 +1999,9 @@
     {
       "name": "Картридж к многоразовой электронной системе, Модель VOOPOO VMATE V2, 0,7 Ом, 3 мл",
       "code": "01473",
-      "quantity": 26,
-      "sum": 9100,
-      "profit": 5438,
+      "quantity": 27,
+      "sum": 9450,
+      "profit": 5648,
       "margin": 60
     },
     {
@@ -2024,8 +2024,8 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1465486,
-      "profit": 793172,
+      "sum": 1473503,
+      "profit": 798509,
       "margin": 54
     }
   ],
