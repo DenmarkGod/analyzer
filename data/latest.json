@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:48:34.294Z",
+  "updatedAt": "2026-12-20T21:04:10.219Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 28,
-        "amount": 40009,
-        "movementAmount": -8988
+        "count": 0,
+        "amount": 0,
+        "movementAmount": -47337
       },
       "orders": {
         "count": 0,
@@ -17,18 +17,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1378991,
+        "income": 1421818,
         "outcome": 0,
-        "balance": 7942808,
-        "todayMovement": 1378991,
-        "movement": 1378991
+        "balance": 7985634,
+        "todayMovement": 1421818,
+        "movement": 1421818
       }
     },
     "week": {
       "sales": {
-        "count": 304,
-        "amount": 380160,
-        "movementAmount": 73122
+        "count": 0,
+        "amount": 0,
+        "movementAmount": -387487
       },
       "orders": {
         "count": 0,
@@ -36,18 +36,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1378991,
+        "income": 1421818,
         "outcome": 0,
-        "balance": 7942808,
-        "todayMovement": 1378991,
-        "movement": 1378991
+        "balance": 7985634,
+        "todayMovement": 1421818,
+        "movement": 1421818
       }
     },
     "month": {
       "sales": {
-        "count": 807,
-        "amount": 951194,
-        "movementAmount": -504523
+        "count": 813,
+        "amount": 958522,
+        "movementAmount": -497195
       },
       "orders": {
         "count": 0,
@@ -55,19 +55,19 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1378991,
+        "income": 1421818,
         "outcome": 0,
-        "balance": 7942808,
-        "todayMovement": 1378991,
-        "movement": 1378991
+        "balance": 7985634,
+        "todayMovement": 1421818,
+        "movement": 1421818
       }
     }
   },
   "salesTrend": [
     {
       "date": "2026-09-21",
-      "quantity": 19,
-      "sum": 17645
+      "quantity": 1,
+      "sum": 970
     },
     {
       "date": "2026-09-22",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-20",
-      "quantity": 19,
-      "sum": 28986
+      "quantity": 31,
+      "sum": 44974
     }
   ],
   "ordersTrend": [
@@ -978,7 +978,7 @@
     }
   ],
   "moneyTrend": {
-    "creditTotal": 17549599,
+    "creditTotal": 17592426,
     "debitTotal": 9606791,
     "series": [
       {
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4626,
-    "totalValueRub": 1599535,
+    "totalValueRub": 1594190,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1943,25 +1943,25 @@
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 84,
-      "sum": 29480,
-      "profit": 17048,
+      "quantity": 82,
+      "sum": 28780,
+      "profit": 16644,
       "margin": 58
     },
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
-      "quantity": 79,
-      "sum": 27310,
-      "profit": 15770,
+      "quantity": 77,
+      "sum": 26610,
+      "profit": 15356,
       "margin": 58
     },
     {
       "name": "Картридж Vaporesso XROS 0.6 Ом 3мл - 1шт",
       "code": "03136",
-      "quantity": 43,
-      "sum": 14980,
-      "profit": 8831,
+      "quantity": 46,
+      "sum": 16030,
+      "profit": 9452,
       "margin": 59
     },
     {
@@ -1973,20 +1973,20 @@
       "margin": 60
     },
     {
-      "name": "Картридж Vaporesso XROS 0.6 Ом 2мл (Corex 3.0-B)",
-      "code": "05376",
-      "quantity": 30,
-      "sum": 10550,
-      "profit": 6410,
-      "margin": 61
-    },
-    {
       "name": "БПК Картридж QWERTY Split 20000 Ананас Питахайя",
       "code": "05918",
       "quantity": 9,
       "sum": 10527,
       "profit": 6252,
       "margin": 59
+    },
+    {
+      "name": "Картридж Vaporesso XROS 0.6 Ом 2мл (Corex 3.0-B)",
+      "code": "05376",
+      "quantity": 28,
+      "sum": 9850,
+      "profit": 5986,
+      "margin": 61
     },
     {
       "name": "БПК POD-Система QWERTY Split 20000 Черника Малина Лёд",
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1476139,
-      "profit": 797842,
+      "sum": 1471914,
+      "profit": 795968,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 22016,
-      "sum": 23612843,
-      "profit": 12382926,
-      "lastDemandDate": "2026-12-20 19:42:00.000"
+      "demandsCount": 22022,
+      "sum": 23620171,
+      "profit": 12386830,
+      "lastDemandDate": "2026-12-20 23:07:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
