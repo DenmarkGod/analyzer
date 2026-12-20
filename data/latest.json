@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:37:19.215Z",
+  "updatedAt": "2026-12-20T16:48:34.294Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 12,
-        "amount": 22292,
-        "movementAmount": -26705
+        "count": 28,
+        "amount": 40009,
+        "movementAmount": -8988
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 288,
-        "amount": 362443,
-        "movementAmount": 55405
+        "count": 304,
+        "amount": 380160,
+        "movementAmount": 73122
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 791,
-        "amount": 933477,
-        "movementAmount": -522240
+        "count": 807,
+        "amount": 951194,
+        "movementAmount": -504523
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-09-21",
-      "quantity": 32,
-      "sum": 33876
+      "quantity": 19,
+      "sum": 17645
     },
     {
       "date": "2026-09-22",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-20",
-      "quantity": 1,
-      "sum": 1160
+      "quantity": 19,
+      "sum": 28986
     }
   ],
   "ordersTrend": [
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4626,
-    "totalValueRub": 1512166,
+    "totalValueRub": 1599535,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1943,9 +1943,9 @@
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 89,
-      "sum": 31230,
-      "profit": 18058,
+      "quantity": 84,
+      "sum": 29480,
+      "profit": 17048,
       "margin": 58
     },
     {
@@ -1959,18 +1959,10 @@
     {
       "name": "Картридж Vaporesso XROS 0.6 Ом 3мл - 1шт",
       "code": "03136",
-      "quantity": 41,
-      "sum": 14280,
-      "profit": 8417,
+      "quantity": 43,
+      "sum": 14980,
+      "profit": 8831,
       "margin": 59
-    },
-    {
-      "name": "Картридж Vaporesso XROS 0.6 Ом 2мл (Corex 3.0-B)",
-      "code": "05376",
-      "quantity": 31,
-      "sum": 10900,
-      "profit": 6622,
-      "margin": 61
     },
     {
       "name": "БПК Картридж QWERTY Split 20000 Алоэ Виноград",
@@ -1979,6 +1971,14 @@
       "sum": 10769,
       "profit": 6514,
       "margin": 60
+    },
+    {
+      "name": "Картридж Vaporesso XROS 0.6 Ом 2мл (Corex 3.0-B)",
+      "code": "05376",
+      "quantity": 30,
+      "sum": 10550,
+      "profit": 6410,
+      "margin": 61
     },
     {
       "name": "БПК Картридж QWERTY Split 20000 Ананас Питахайя",
@@ -2005,37 +2005,37 @@
       "margin": 60
     },
     {
-      "name": "Картридж Vaporesso XROS COREX 3.0 (TOP FILL) 3мл. 0.6 Ом - 1шт",
-      "code": "06454",
-      "quantity": 25,
-      "sum": 8750,
-      "profit": 5150,
-      "margin": 59
-    },
-    {
       "name": "ОС PAFOS 20.000 Двойное Яблоко / Double apple",
       "code": "02307",
       "quantity": 3,
       "sum": 8430,
       "profit": 4830,
       "margin": 57
+    },
+    {
+      "name": "БПК Картридж QWERTY Split 20000 Мята",
+      "code": "05920",
+      "quantity": 7,
+      "sum": 8349,
+      "profit": 5054,
+      "margin": 61
     }
   ],
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1474093,
-      "profit": 797414,
+      "sum": 1476139,
+      "profit": 797842,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 22000,
-      "sum": 23595126,
-      "profit": 12373647,
-      "lastDemandDate": "2026-12-20 14:35:00.000"
+      "demandsCount": 22016,
+      "sum": 23612843,
+      "profit": 12382926,
+      "lastDemandDate": "2026-12-20 19:42:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
