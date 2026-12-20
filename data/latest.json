@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:38:04.327Z",
+  "updatedAt": "2026-12-20T11:37:19.215Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -48997
+        "count": 12,
+        "amount": 22292,
+        "movementAmount": -26705
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 276,
-        "amount": 340151,
-        "movementAmount": 33113
+        "count": 288,
+        "amount": 362443,
+        "movementAmount": 55405
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 779,
-        "amount": 911185,
-        "movementAmount": -544532
+        "count": 791,
+        "amount": 933477,
+        "movementAmount": -522240
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-09-21",
-      "quantity": 36,
-      "sum": 38516
+      "quantity": 32,
+      "sum": 33876
     },
     {
       "date": "2026-09-22",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-20",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 1,
+      "sum": 1160
     }
   ],
   "ordersTrend": [
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4626,
-    "totalValueRub": 1514943,
+    "totalValueRub": 1512166,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1720,70 +1720,70 @@
         "code": "00006",
         "stock": 3,
         "uom": "шт",
-        "stockDays": 596
+        "stockDays": 597
       },
       {
         "name": "HA-122 Мундштук алюминий 30 см",
         "code": "00897",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 591
+        "stockDays": 592
       },
       {
         "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
         "code": "00391",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 591
+        "stockDays": 592
       },
       {
         "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
         "code": "00403",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 591
+        "stockDays": 592
       },
       {
         "name": "Уголь ROCK CUBE 25mm 72 куб",
         "code": "2",
         "stock": 5,
         "uom": "шт",
-        "stockDays": 591
+        "stockDays": 592
       },
       {
         "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 586
+        "stockDays": 587
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 586
+        "stockDays": 587
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 586
+        "stockDays": 587
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 586
+        "stockDays": 587
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 586
+        "stockDays": 587
       }
     ],
     "outOfStock": [
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1473503,
-      "profit": 798509,
+      "sum": 1474093,
+      "profit": 797414,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 21988,
-      "sum": 23572834,
-      "profit": 12364054,
-      "lastDemandDate": "2026-12-19 22:19:00.000"
+      "demandsCount": 22000,
+      "sum": 23595126,
+      "profit": 12373647,
+      "lastDemandDate": "2026-12-20 14:35:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
