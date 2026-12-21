@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:04:10.219Z",
+  "updatedAt": "2026-12-21T03:55:11.732Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -64,11 +64,6 @@
     }
   },
   "salesTrend": [
-    {
-      "date": "2026-09-21",
-      "quantity": 1,
-      "sum": 970
-    },
     {
       "date": "2026-09-22",
       "quantity": 19,
@@ -516,16 +511,16 @@
     },
     {
       "date": "2026-12-20",
-      "quantity": 31,
-      "sum": 44974
+      "quantity": 34,
+      "sum": 47337
+    },
+    {
+      "date": "2026-12-21",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "ordersTrend": [
-    {
-      "date": "2026-09-21",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-09-22",
       "quantity": 0,
@@ -975,18 +970,17 @@
       "date": "2026-12-20",
       "quantity": 0,
       "sum": 0
+    },
+    {
+      "date": "2026-12-21",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "moneyTrend": {
     "creditTotal": 17592426,
     "debitTotal": 9606791,
     "series": [
-      {
-        "date": "2026-09-21",
-        "credit": 37553,
-        "debit": 0,
-        "balance": 37553
-      },
       {
         "date": "2026-09-22",
         "credit": 15533,
@@ -1523,6 +1517,12 @@
       },
       {
         "date": "2026-12-20",
+        "credit": 42827,
+        "debit": 0,
+        "balance": 42827
+      },
+      {
+        "date": "2026-12-21",
         "credit": 0,
         "debit": 0,
         "balance": 0
@@ -1981,14 +1981,6 @@
       "margin": 59
     },
     {
-      "name": "Картридж Vaporesso XROS 0.6 Ом 2мл (Corex 3.0-B)",
-      "code": "05376",
-      "quantity": 28,
-      "sum": 9850,
-      "profit": 5986,
-      "margin": 61
-    },
-    {
       "name": "БПК POD-Система QWERTY Split 20000 Черника Малина Лёд",
       "code": "05903",
       "quantity": 5,
@@ -2003,6 +1995,14 @@
       "sum": 9450,
       "profit": 5648,
       "margin": 60
+    },
+    {
+      "name": "Картридж Vaporesso XROS 0.6 Ом 2мл (Corex 3.0-B)",
+      "code": "05376",
+      "quantity": 26,
+      "sum": 9150,
+      "profit": 5562,
+      "margin": 61
     },
     {
       "name": "ОС PAFOS 20.000 Двойное Яблоко / Double apple",
@@ -2024,8 +2024,8 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1471914,
-      "profit": 795968,
+      "sum": 1467138,
+      "profit": 793485,
       "margin": 54
     }
   ],
