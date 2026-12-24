@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:13:20.050Z",
+  "updatedAt": "2026-12-24T22:28:21.111Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 22,
-        "amount": 24831,
-        "movementAmount": -67774
+        "count": 0,
+        "amount": 0,
+        "movementAmount": -78192
       },
       "orders": {
         "count": 0,
@@ -17,18 +17,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1443278,
+        "income": 1481686,
         "outcome": 0,
-        "balance": 8210856,
-        "todayMovement": 1443278,
-        "movement": 1443278
+        "balance": 8273842,
+        "todayMovement": 1481686,
+        "movement": 1481686
       }
     },
     "week": {
       "sales": {
-        "count": 210,
-        "amount": 284629,
-        "movementAmount": -102858
+        "count": 252,
+        "amount": 337990,
+        "movementAmount": -49497
       },
       "orders": {
         "count": 0,
@@ -36,18 +36,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1443278,
+        "income": 1481686,
         "outcome": 0,
-        "balance": 8210856,
-        "todayMovement": 1443278,
-        "movement": 1443278
+        "balance": 8273842,
+        "todayMovement": 1481686,
+        "movement": 1481686
       }
     },
     "month": {
       "sales": {
-        "count": 1023,
-        "amount": 1243152,
-        "movementAmount": -212566
+        "count": 1065,
+        "amount": 1296513,
+        "movementAmount": -159205
       },
       "orders": {
         "count": 0,
@@ -55,19 +55,19 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1443278,
+        "income": 1481686,
         "outcome": 0,
-        "balance": 8210856,
-        "todayMovement": 1443278,
-        "movement": 1443278
+        "balance": 8273842,
+        "todayMovement": 1481686,
+        "movement": 1481686
       }
     }
   },
   "salesTrend": [
     {
       "date": "2026-09-25",
-      "quantity": 23,
-      "sum": 18841
+      "quantity": 2,
+      "sum": 3585
     },
     {
       "date": "2026-09-26",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-24",
-      "quantity": 9,
-      "sum": 13320
+      "quantity": 60,
+      "sum": 71227
     }
   ],
   "ordersTrend": [
@@ -978,7 +978,7 @@
     }
   ],
   "moneyTrend": {
-    "creditTotal": 17817647,
+    "creditTotal": 17880633,
     "debitTotal": 9606791,
     "series": [
       {
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4645,
-    "totalValueRub": 1699449,
+    "totalValueRub": 1725085,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1614,7 +1614,7 @@
       {
         "name": "Ароматизатор пищевой PickMe со вкусом Дынный микс",
         "code": "03815",
-        "stock": 1,
+        "stock": 0,
         "uom": "шт"
       },
       {
@@ -1696,6 +1696,12 @@
         "uom": "шт"
       },
       {
+        "name": "Ароматизатор пищевой PickMe со вкусом Яблочный Чупа-Чупс",
+        "code": "03835",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
         "name": "Ароматизатор пищевой PickMe со вкусом Ягодный Тик-Так",
         "code": "03836",
         "stock": 0,
@@ -1704,12 +1710,6 @@
       {
         "name": "Ароматизатор пищевой PickMe со вкусом Ягоды асаи",
         "code": "03837",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "(MT) Black Burn 25гр Limited Алматинская халва штрихкод",
-        "code": "06027",
         "stock": 0,
         "uom": "шт"
       }
@@ -1943,25 +1943,25 @@
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 85,
-      "sum": 29795,
-      "profit": 17215,
+      "quantity": 86,
+      "sum": 30145,
+      "profit": 17417,
       "margin": 58
     },
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
-      "quantity": 73,
-      "sum": 25210,
-      "profit": 14541,
-      "margin": 58
+      "quantity": 74,
+      "sum": 25560,
+      "profit": 14748,
+      "margin": 59
     },
     {
       "name": "Картридж Vaporesso XROS 0.6 Ом 3мл - 1шт",
       "code": "03136",
-      "quantity": 62,
-      "sum": 21630,
-      "profit": 12764,
+      "quantity": 63,
+      "sum": 21980,
+      "profit": 12971,
       "margin": 59
     },
     {
@@ -1975,9 +1975,9 @@
     {
       "name": "Картридж к многоразовой электронной системе, Модель VOOPOO VMATE V2, 0,7 Ом, 3 мл",
       "code": "01473",
-      "quantity": 28,
-      "sum": 9800,
-      "profit": 5863,
+      "quantity": 30,
+      "sum": 10500,
+      "profit": 6283,
       "margin": 60
     },
     {
@@ -2005,37 +2005,37 @@
       "margin": 57
     },
     {
+      "name": "ОС PAFOS 20.000 Карамбола 1 шт",
+      "code": "04618",
+      "quantity": 3,
+      "sum": 8430,
+      "profit": 4530,
+      "margin": 54
+    },
+    {
       "name": "ОС PAFOS 20.000 Мятный чай / Mint tea",
       "code": "03323",
       "quantity": 3,
       "sum": 8150,
       "profit": 4550,
       "margin": 56
-    },
-    {
-      "name": "БПК Картридж QWERTY Split 20000 Ананас Питахайя",
-      "code": "05918",
-      "quantity": 7,
-      "sum": 8107,
-      "profit": 4782,
-      "margin": 59
     }
   ],
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1584971,
-      "profit": 857547,
+      "sum": 1617670,
+      "profit": 874046,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 22232,
-      "sum": 23904800,
-      "profit": 12542114,
-      "lastDemandDate": "2026-12-24 16:01:00.000"
+      "demandsCount": 22274,
+      "sum": 23958161,
+      "profit": 12569447,
+      "lastDemandDate": "2026-12-24 23:41:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
