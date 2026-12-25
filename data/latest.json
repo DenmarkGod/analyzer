@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:28:21.111Z",
+  "updatedAt": "2026-12-25T04:36:53.455Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -64,11 +64,6 @@
     }
   },
   "salesTrend": [
-    {
-      "date": "2026-09-25",
-      "quantity": 2,
-      "sum": 3585
-    },
     {
       "date": "2026-09-26",
       "quantity": 39,
@@ -516,16 +511,16 @@
     },
     {
       "date": "2026-12-24",
-      "quantity": 60,
-      "sum": 71227
+      "quantity": 64,
+      "sum": 78192
+    },
+    {
+      "date": "2026-12-25",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "ordersTrend": [
-    {
-      "date": "2026-09-25",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-09-26",
       "quantity": 0,
@@ -975,6 +970,11 @@
       "date": "2026-12-24",
       "quantity": 0,
       "sum": 0
+    },
+    {
+      "date": "2026-12-25",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "moneyTrend": {
@@ -982,16 +982,10 @@
     "debitTotal": 9606791,
     "series": [
       {
-        "date": "2026-09-25",
-        "credit": 0,
-        "debit": 0,
-        "balance": 0
-      },
-      {
         "date": "2026-09-26",
-        "credit": 57145,
+        "credit": 38090,
         "debit": 0,
-        "balance": 57145
+        "balance": 38090
       },
       {
         "date": "2026-09-27",
@@ -1523,6 +1517,12 @@
       },
       {
         "date": "2026-12-24",
+        "credit": 62986,
+        "debit": 0,
+        "balance": 62986
+      },
+      {
+        "date": "2026-12-25",
         "credit": 0,
         "debit": 0,
         "balance": 0
@@ -1951,10 +1951,10 @@
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
-      "quantity": 74,
-      "sum": 25560,
-      "profit": 14748,
-      "margin": 59
+      "quantity": 78,
+      "sum": 26666,
+      "profit": 15282,
+      "margin": 58
     },
     {
       "name": "Картридж Vaporesso XROS 0.6 Ом 3мл - 1шт",
@@ -2013,19 +2013,19 @@
       "margin": 54
     },
     {
-      "name": "ОС PAFOS 20.000 Мятный чай / Mint tea",
-      "code": "03323",
+      "name": "ОС PAFOS 20.000 Лимончелло / Limoncello",
+      "code": "02306",
       "quantity": 3,
-      "sum": 8150,
-      "profit": 4550,
-      "margin": 56
+      "sum": 8430,
+      "profit": 4830,
+      "margin": 57
     }
   ],
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1617670,
-      "profit": 874046,
+      "sum": 1624635,
+      "profit": 877948,
       "margin": 54
     }
   ],
