@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:36:53.455Z",
+  "updatedAt": "2026-12-25T13:01:25.845Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -78192
+        "count": 11,
+        "amount": 17353,
+        "movementAmount": -60839
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 252,
-        "amount": 337990,
-        "movementAmount": -49497
+        "count": 263,
+        "amount": 355343,
+        "movementAmount": -32144
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 1065,
-        "amount": 1296513,
-        "movementAmount": -159205
+        "count": 1076,
+        "amount": 1313866,
+        "movementAmount": -141852
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-09-26",
-      "quantity": 39,
-      "sum": 39067
+      "quantity": 33,
+      "sum": 32496
     },
     {
       "date": "2026-09-27",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-25",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 2,
+      "sum": 5115
     }
   ],
   "ordersTrend": [
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4645,
-    "totalValueRub": 1725085,
+    "totalValueRub": 1714715,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1579,6 +1579,12 @@
         "name": "Ароматизатор пищевой NUM Ням со вкусом Ореховый Латте",
         "code": "05305",
         "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "Ароматизатор пищевой OffLine со вкусом Виноград",
+        "code": "04360",
+        "stock": 1,
         "uom": "шт"
       },
       {
@@ -1706,12 +1712,6 @@
         "code": "03836",
         "stock": 0,
         "uom": "шт"
-      },
-      {
-        "name": "Ароматизатор пищевой PickMe со вкусом Ягоды асаи",
-        "code": "03837",
-        "stock": 0,
-        "uom": "шт"
       }
     ],
     "staleStock": [
@@ -1720,70 +1720,70 @@
         "code": "00006",
         "stock": 3,
         "uom": "шт",
-        "stockDays": 601
+        "stockDays": 602
       },
       {
         "name": "HA-122 Мундштук алюминий 30 см",
         "code": "00897",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 596
+        "stockDays": 597
       },
       {
         "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
         "code": "00391",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 596
+        "stockDays": 597
       },
       {
         "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
         "code": "00403",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 596
+        "stockDays": 597
       },
       {
         "name": "Уголь ROCK CUBE 25mm 72 куб",
         "code": "2",
         "stock": 5,
         "uom": "шт",
-        "stockDays": 596
+        "stockDays": 597
       },
       {
         "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 591
+        "stockDays": 592
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 591
+        "stockDays": 592
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 591
+        "stockDays": 592
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 591
+        "stockDays": 592
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 591
+        "stockDays": 592
       }
     ],
     "outOfStock": [
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1624635,
-      "profit": 877948,
+      "sum": 1617905,
+      "profit": 874462,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 22274,
-      "sum": 23958161,
-      "profit": 12569447,
-      "lastDemandDate": "2026-12-24 23:41:00.000"
+      "demandsCount": 22285,
+      "sum": 23975514,
+      "profit": 12577930,
+      "lastDemandDate": "2026-12-25 15:39:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
