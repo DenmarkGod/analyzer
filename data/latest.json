@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:33:56.581Z",
+  "updatedAt": "2026-12-26T12:24:51.483Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -82180
+        "count": 15,
+        "amount": 17304,
+        "movementAmount": -64876
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 306,
-        "amount": 420170,
-        "movementAmount": 32683
+        "count": 321,
+        "amount": 437474,
+        "movementAmount": 49987
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 1119,
-        "amount": 1378693,
-        "movementAmount": -77025
+        "count": 1134,
+        "amount": 1395997,
+        "movementAmount": -59721
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-09-27",
-      "quantity": 26,
-      "sum": 23226
+      "quantity": 20,
+      "sum": 16874
     },
     {
       "date": "2026-09-28",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-26",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 6,
+      "sum": 3564
     }
   ],
   "ordersTrend": [
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4645,
-    "totalValueRub": 1680607,
+    "totalValueRub": 1672428,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
@@ -1720,70 +1720,70 @@
         "code": "00006",
         "stock": 3,
         "uom": "шт",
-        "stockDays": 602
+        "stockDays": 603
       },
       {
         "name": "HA-122 Мундштук алюминий 30 см",
         "code": "00897",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 597
+        "stockDays": 598
       },
       {
         "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
         "code": "00391",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 597
+        "stockDays": 598
       },
       {
         "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
         "code": "00403",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 597
+        "stockDays": 598
       },
       {
         "name": "Уголь ROCK CUBE 25mm 72 куб",
         "code": "2",
         "stock": 5,
         "uom": "шт",
-        "stockDays": 597
+        "stockDays": 598
       },
       {
         "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 592
+        "stockDays": 593
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 592
+        "stockDays": 593
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 592
+        "stockDays": 593
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 592
+        "stockDays": 593
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 592
+        "stockDays": 593
       }
     ],
     "outOfStock": [
@@ -1959,9 +1959,9 @@
     {
       "name": "Картридж Vaporesso XROS 0.6 Ом 3мл - 1шт",
       "code": "03136",
-      "quantity": 67,
-      "sum": 23380,
-      "profit": 13799,
+      "quantity": 68,
+      "sum": 23730,
+      "profit": 14006,
       "margin": 59
     },
     {
@@ -1989,6 +1989,14 @@
       "margin": 61
     },
     {
+      "name": "БПК Картридж QWERTY Split 20000 Арбуз Лайм",
+      "code": "05917",
+      "quantity": 8,
+      "sum": 9196,
+      "profit": 5406,
+      "margin": 59
+    },
+    {
       "name": "ОС PAFOS 20.000 new Кактус Лимон / Cactus Lemon",
       "code": "03327",
       "quantity": 3,
@@ -2011,31 +2019,23 @@
       "sum": 8430,
       "profit": 4530,
       "margin": 54
-    },
-    {
-      "name": "ОС PAFOS 20.000 Лимончелло / Limoncello",
-      "code": "02306",
-      "quantity": 3,
-      "sum": 8430,
-      "profit": 4830,
-      "margin": 57
     }
   ],
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1645874,
-      "profit": 887047,
+      "sum": 1642633,
+      "profit": 885167,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 22328,
-      "sum": 24040341,
-      "profit": 12611408,
-      "lastDemandDate": "2026-12-25 22:43:00.000"
+      "demandsCount": 22343,
+      "sum": 24057645,
+      "profit": 12621958,
+      "lastDemandDate": "2026-12-26 15:16:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
