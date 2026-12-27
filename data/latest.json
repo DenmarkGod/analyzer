@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:16:04.679Z",
+  "updatedAt": "2026-12-27T12:39:28.588Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -68717
+        "count": 17,
+        "amount": 15704,
+        "movementAmount": -53013
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 359,
-        "amount": 488887,
-        "movementAmount": 101400
+        "count": 376,
+        "amount": 504591,
+        "movementAmount": 117104
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 1172,
-        "amount": 1447410,
-        "movementAmount": -8308
+        "count": 1189,
+        "amount": 1463114,
+        "movementAmount": 7396
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-09-28",
-      "quantity": 31,
-      "sum": 28058
+      "quantity": 24,
+      "sum": 23446
     },
     {
       "date": "2026-09-29",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-27",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 3,
+      "sum": 4843
     }
   ],
   "ordersTrend": [
@@ -1531,185 +1531,185 @@
   },
   "stock": {
     "totalSkuCount": 4645,
-    "totalValueRub": 1646053,
+    "totalValueRub": 1721883,
     "lowStock": [
-      {
-        "name": "Ароматизатор пищевой NUM Ням со вкусом Банан Черника",
-        "code": "05301",
-        "stock": 1,
-        "uom": "шт"
-      },
-      {
-        "name": "Ароматизатор пищевой NUM Ням со вкусом Гибискус Черная смородина Малина",
-        "code": "05318",
-        "stock": 1,
-        "uom": "шт"
-      },
-      {
-        "name": "Ароматизатор пищевой NUM Ням со вкусом Киви Маракуйя",
-        "code": "05317",
-        "stock": 0,
-        "uom": "шт"
-      },
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Клубника Киви Гранат",
         "code": "05319",
-        "stock": -3,
-        "uom": "шт"
-      },
-      {
-        "name": "Ароматизатор пищевой NUM Ням со вкусом Клубничная Фруттелла",
-        "code": "05308",
         "stock": 0,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой NUM Ням со вкусом Клубничный Чупа-чупс",
-        "code": "05303",
+        "name": "(MT) Black Burn 25гр Limited Алматинская халва штрихкод",
+        "code": "06027",
         "stock": 0,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой NUM Ням со вкусом Мандарин Кумкват",
-        "code": "05316",
+        "name": "(МТ) Black Burn 25гр After8 - Шоколад мята",
+        "code": "01852",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Almond Icecream - Миндальное мороженое",
+        "code": "01853",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Ananas Shock - Кислый ананас",
+        "code": "01474",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Apple Shock - Кислое зелёное яблоко",
+        "code": "04200",
         "stock": 1,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой NUM Ням со вкусом Ореховый Латте",
-        "code": "05305",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "Ароматизатор пищевой OffLine со вкусом Виноград",
-        "code": "04360",
+        "name": "(МТ) Black Burn 25гр Barberry Shock - Кислый барбарис",
+        "code": "04202",
         "stock": 1,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой OffLine со вкусом Фруктовый чай",
-        "code": "04335",
+        "name": "(МТ) Black Burn 25гр Berry Halls - Ягодный холлс",
+        "code": "06029",
         "stock": 0,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой PickMe со вкусом Арбузный Рондо",
-        "code": "03810",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "Ароматизатор пищевой PickMe со вкусом Виноград — Чёрная смородина",
-        "code": "03811",
+        "name": "(МТ) Black Burn 25гр Berry Lemonade - Ягодный лимонад",
+        "code": "01476",
         "stock": 1,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой PickMe со вкусом Вишня — Лайм",
-        "code": "03813",
+        "name": "(МТ) Black Burn 25гр BlackBerry Lemonade - Ежевичный лимонад",
+        "code": "01477",
         "stock": 0,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой PickMe со вкусом Грейпфрут — Кактус",
-        "code": "03814",
+        "name": "(МТ) Black Burn 25гр Blackcola - Кола",
+        "code": "01478",
         "stock": 0,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой PickMe со вкусом Дынный микс",
-        "code": "03815",
+        "name": "(МТ) Black Burn 25гр Blueberry - Голубика",
+        "code": "04320",
         "stock": 0,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой PickMe со вкусом Земляника — Драгонфрут",
-        "code": "03816",
+        "name": "(МТ) Black Burn 25гр Brownie - Брауни",
+        "code": "01848",
         "stock": 0,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой PickMe со вкусом Киви — Малина",
-        "code": "03817",
+        "name": "(МТ) Black Burn 25гр Bubble Gum - Фруктовая жвачка",
+        "code": "01479",
         "stock": 0,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой PickMe со вкусом Клубника — Маракуйя",
-        "code": "03818",
+        "name": "(МТ) Black Burn 25гр Cane Mint - Тросниковая мята",
+        "code": "01855",
         "stock": 0,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой PickMe со вкусом Клубника — Персик",
-        "code": "03819",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "Ароматизатор пищевой PickMe со вкусом Красная смородина — Клубника",
-        "code": "03820",
+        "name": "(МТ) Black Burn 25гр Cherry Garden - Вишнёво-черешневый сок",
+        "code": "01822",
         "stock": 1,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой PickMe со вкусом Лайм — Мята",
-        "code": "03821",
-        "stock": 1,
-        "uom": "шт"
-      },
-      {
-        "name": "Ароматизатор пищевой PickMe со вкусом Манго — Малина",
-        "code": "03824",
+        "name": "(МТ) Black Burn 25гр Cherry Shock - Кислая вишня",
+        "code": "04324",
         "stock": 0,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой PickMe со вкусом Мандарин",
-        "code": "03825",
+        "name": "(МТ) Black Burn 25гр Cranberry Shock - Кислая клюква",
+        "code": "01850",
         "stock": 1,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой PickMe со вкусом Морс",
-        "code": "03827",
+        "name": "(МТ) Black Burn 25гр Creme Brulee - Десерт Крем-Брюле",
+        "code": "01481",
         "stock": 1,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой PickMe со вкусом Персик — Ананас — Манго",
-        "code": "03828",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "Ароматизатор пищевой PickMe со вкусом Синяя Малина",
-        "code": "03829",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "Ароматизатор пищевой PickMe со вкусом Скандик — Лесные ягоды",
-        "code": "03830",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "Ароматизатор пищевой PickMe со вкусом Скитлс",
-        "code": "03831",
-        "stock": -1,
-        "uom": "шт"
-      },
-      {
-        "name": "Ароматизатор пищевой PickMe со вкусом Яблочный Чупа-Чупс",
-        "code": "03835",
+        "name": "(МТ) Black Burn 25гр Ekzo Mango - Сочное манго",
+        "code": "01482",
         "stock": 1,
         "uom": "шт"
       },
       {
-        "name": "Ароматизатор пищевой PickMe со вкусом Ягодный Тик-Так",
-        "code": "03836",
+        "name": "(МТ) Black Burn 25гр Elka - Ёлка",
+        "code": "01483",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Epic Yogurt - Черничный йогурт",
+        "code": "01484",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Famous Apple - Зелёное яблоко со льдом",
+        "code": "01486",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Garnet - Гранат",
+        "code": "01487",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Gooseberry Shock - Кислый крыжовник",
+        "code": "04322",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Guf Ice Baby - Ягодный сорбет с грейпфрутом",
+        "code": "01490",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Haribon - Мармелад-кола",
+        "code": "04314",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Irish Cream - Ирландский крем",
+        "code": "01846",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр It's not Black Currant (Red currant) - Красная смородина",
+        "code": "05543",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Kiwi Stoner - Смузи из киви",
+        "code": "01492",
         "stock": 0,
         "uom": "шт"
       }
@@ -1720,70 +1720,70 @@
         "code": "00006",
         "stock": 3,
         "uom": "шт",
-        "stockDays": 603
+        "stockDays": 604
       },
       {
         "name": "HA-122 Мундштук алюминий 30 см",
         "code": "00897",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 598
+        "stockDays": 599
       },
       {
         "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
         "code": "00391",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 598
+        "stockDays": 599
       },
       {
         "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
         "code": "00403",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 598
+        "stockDays": 599
       },
       {
         "name": "Уголь ROCK CUBE 25mm 72 куб",
         "code": "2",
         "stock": 5,
         "uom": "шт",
-        "stockDays": 598
+        "stockDays": 599
       },
       {
         "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 593
+        "stockDays": 594
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 593
+        "stockDays": 594
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 593
+        "stockDays": 594
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 593
+        "stockDays": 594
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 593
+        "stockDays": 594
       }
     ],
     "outOfStock": [
@@ -1951,9 +1951,9 @@
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
-      "quantity": 78,
-      "sum": 26666,
-      "profit": 15285,
+      "quantity": 76,
+      "sum": 25966,
+      "profit": 15079,
       "margin": 58
     },
     {
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1676440,
-      "profit": 904468,
+      "sum": 1674497,
+      "profit": 903674,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 22381,
-      "sum": 24109058,
-      "profit": 12649617,
-      "lastDemandDate": "2026-12-26 23:10:00.000"
+      "demandsCount": 22398,
+      "sum": 24124762,
+      "profit": 12658022,
+      "lastDemandDate": "2026-12-27 15:39:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
