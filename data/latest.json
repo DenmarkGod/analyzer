@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:39:28.588Z",
+  "updatedAt": "2026-12-27T21:52:17.436Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 17,
-        "amount": 15704,
-        "movementAmount": -53013
+        "count": 2,
+        "amount": 1800,
+        "movementAmount": -47311
       },
       "orders": {
         "count": 0,
@@ -17,18 +17,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1566689,
+        "income": 1462687,
         "outcome": 0,
         "balance": 8416868,
-        "todayMovement": 1566689,
-        "movement": 1566689
+        "todayMovement": 1462687,
+        "movement": 1462687
       }
     },
     "week": {
       "sales": {
-        "count": 376,
-        "amount": 504591,
-        "movementAmount": 117104
+        "count": 2,
+        "amount": 1800,
+        "movementAmount": -536198
       },
       "orders": {
         "count": 0,
@@ -36,18 +36,18 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1566689,
+        "income": 1462687,
         "outcome": 0,
         "balance": 8416868,
-        "todayMovement": 1566689,
-        "movement": 1566689
+        "todayMovement": 1462687,
+        "movement": 1462687
       }
     },
     "month": {
       "sales": {
-        "count": 1189,
-        "amount": 1463114,
-        "movementAmount": 7396
+        "count": 1214,
+        "amount": 1498321,
+        "movementAmount": 42603
       },
       "orders": {
         "count": 0,
@@ -55,19 +55,19 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1566689,
+        "income": 1462687,
         "outcome": 0,
         "balance": 8416868,
-        "todayMovement": 1566689,
-        "movement": 1566689
+        "todayMovement": 1462687,
+        "movement": 1462687
       }
     }
   },
   "salesTrend": [
     {
       "date": "2026-09-28",
-      "quantity": 24,
-      "sum": 23446
+      "quantity": 1,
+      "sum": 50
     },
     {
       "date": "2026-09-29",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-27",
-      "quantity": 3,
-      "sum": 4843
+      "quantity": 39,
+      "sum": 45821
     }
   ],
   "ordersTrend": [
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4645,
-    "totalValueRub": 1721883,
+    "totalValueRub": 1703745,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Клубника Киви Гранат",
@@ -1949,20 +1949,20 @@
       "margin": 58
     },
     {
-      "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
-      "code": "03530",
-      "quantity": 76,
-      "sum": 25966,
-      "profit": 15079,
-      "margin": 58
-    },
-    {
       "name": "Картридж Vaporesso XROS 0.6 Ом 3мл - 1шт",
       "code": "03136",
-      "quantity": 74,
-      "sum": 25830,
-      "profit": 15248,
+      "quantity": 81,
+      "sum": 28280,
+      "profit": 16697,
       "margin": 59
+    },
+    {
+      "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
+      "code": "03530",
+      "quantity": 75,
+      "sum": 25616,
+      "profit": 14873,
+      "margin": 58
     },
     {
       "name": "БПК Картридж QWERTY Split 20000 Алоэ Виноград",
@@ -1979,22 +1979,6 @@
       "sum": 11200,
       "profit": 6705,
       "margin": 60
-    },
-    {
-      "name": "БПК POD-Система QWERTY Split 20000 Черника Малина Лёд",
-      "code": "05903",
-      "quantity": 5,
-      "sum": 9555,
-      "profit": 5855,
-      "margin": 61
-    },
-    {
-      "name": "ОС PAFOS 20.000 new Кактус Лимон / Cactus Lemon",
-      "code": "03327",
-      "quantity": 3,
-      "sum": 8430,
-      "profit": 4830,
-      "margin": 57
     },
     {
       "name": "ОС PAFOS 20.000 Двойное Яблоко / Double apple",
@@ -2019,23 +2003,39 @@
       "sum": 8430,
       "profit": 4830,
       "margin": 57
+    },
+    {
+      "name": "БПК Картридж QWERTY Split 20000 Ананас Питахайя",
+      "code": "05918",
+      "quantity": 7,
+      "sum": 8107,
+      "profit": 4782,
+      "margin": 59
+    },
+    {
+      "name": "БПК Картридж QWERTY Split 20000 Арбуз Лайм",
+      "code": "05917",
+      "quantity": 7,
+      "sum": 8107,
+      "profit": 4792,
+      "margin": 59
     }
   ],
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1674497,
-      "profit": 903674,
+      "sum": 1658066,
+      "profit": 893854,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 22398,
-      "sum": 24124762,
-      "profit": 12658022,
-      "lastDemandDate": "2026-12-27 15:39:00.000"
+      "demandsCount": 22423,
+      "sum": 24159969,
+      "profit": 12676996,
+      "lastDemandDate": "2026-12-28 00:24:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
