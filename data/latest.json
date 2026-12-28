@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:45:10.977Z",
+  "updatedAt": "2026-12-28T15:32:55.015Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 2,
-        "amount": 1800,
-        "movementAmount": -47311
+        "count": 35,
+        "amount": 42610,
+        "movementAmount": -6501
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 2,
-        "amount": 1800,
-        "movementAmount": -536198
+        "count": 35,
+        "amount": 42610,
+        "movementAmount": -495388
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 1214,
-        "amount": 1498321,
-        "movementAmount": 42603
+        "count": 1247,
+        "amount": 1539131,
+        "movementAmount": 83413
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-09-29",
-      "quantity": 25,
-      "sum": 25672
+      "quantity": 21,
+      "sum": 21354
     },
     {
       "date": "2026-09-30",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-28",
-      "quantity": 2,
-      "sum": 1800
+      "quantity": 16,
+      "sum": 20231
     }
   ],
   "ordersTrend": [
@@ -1531,12 +1531,12 @@
   },
   "stock": {
     "totalSkuCount": 4645,
-    "totalValueRub": 1703745,
+    "totalValueRub": 1685330,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Клубника Киви Гранат",
         "code": "05319",
-        "stock": 0,
+        "stock": -1,
         "uom": "шт"
       },
       {
@@ -1720,70 +1720,70 @@
         "code": "00006",
         "stock": 3,
         "uom": "шт",
-        "stockDays": 604
+        "stockDays": 605
       },
       {
         "name": "HA-122 Мундштук алюминий 30 см",
         "code": "00897",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 599
+        "stockDays": 600
       },
       {
         "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
         "code": "00391",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 599
+        "stockDays": 600
       },
       {
         "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
         "code": "00403",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 599
+        "stockDays": 600
       },
       {
         "name": "Уголь ROCK CUBE 25mm 72 куб",
         "code": "2",
         "stock": 5,
         "uom": "шт",
-        "stockDays": 599
+        "stockDays": 600
       },
       {
         "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 594
+        "stockDays": 595
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 594
+        "stockDays": 595
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 594
+        "stockDays": 595
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 594
+        "stockDays": 595
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 594
+        "stockDays": 595
       }
     ],
     "outOfStock": [
@@ -1941,20 +1941,20 @@
   },
   "topProducts": [
     {
+      "name": "Картридж Vaporesso XROS 0.6 Ом 3мл - 1шт",
+      "code": "03136",
+      "quantity": 87,
+      "sum": 30380,
+      "profit": 17939,
+      "margin": 59
+    },
+    {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
       "quantity": 86,
       "sum": 30145,
       "profit": 17417,
       "margin": 58
-    },
-    {
-      "name": "Картридж Vaporesso XROS 0.6 Ом 3мл - 1шт",
-      "code": "03136",
-      "quantity": 81,
-      "sum": 28280,
-      "profit": 16697,
-      "margin": 59
     },
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
@@ -1979,6 +1979,14 @@
       "sum": 11200,
       "profit": 6705,
       "margin": 60
+    },
+    {
+      "name": "БПК Электронная Сигарета LOST MARY BM16000 Перечная Мята",
+      "code": "02381",
+      "quantity": 6,
+      "sum": 9480,
+      "profit": 4680,
+      "margin": 49
     },
     {
       "name": "ОС PAFOS 20.000 Двойное Яблоко / Double apple",
@@ -2011,31 +2019,23 @@
       "sum": 8107,
       "profit": 4782,
       "margin": 59
-    },
-    {
-      "name": "БПК Картридж QWERTY Split 20000 Арбуз Лайм",
-      "code": "05917",
-      "quantity": 7,
-      "sum": 8107,
-      "profit": 4792,
-      "margin": 59
     }
   ],
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1658321,
-      "profit": 894773,
+      "sum": 1656292,
+      "profit": 895339,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 22423,
-      "sum": 24159969,
-      "profit": 12676996,
-      "lastDemandDate": "2026-12-28 00:24:00.000"
+      "demandsCount": 22456,
+      "sum": 24200779,
+      "profit": 12699391,
+      "lastDemandDate": "2026-12-28 18:31:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
