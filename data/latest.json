@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:52:17.436Z",
+  "updatedAt": "2026-12-28T04:45:10.977Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -17,11 +17,11 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1462687,
+        "income": 1510570,
         "outcome": 0,
-        "balance": 8416868,
-        "todayMovement": 1462687,
-        "movement": 1462687
+        "balance": 8464751,
+        "todayMovement": 1510570,
+        "movement": 1510570
       }
     },
     "week": {
@@ -36,11 +36,11 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1462687,
+        "income": 1510570,
         "outcome": 0,
-        "balance": 8416868,
-        "todayMovement": 1462687,
-        "movement": 1462687
+        "balance": 8464751,
+        "todayMovement": 1510570,
+        "movement": 1510570
       }
     },
     "month": {
@@ -55,20 +55,15 @@
         "movementAmount": 0
       },
       "money": {
-        "income": 1462687,
+        "income": 1510570,
         "outcome": 0,
-        "balance": 8416868,
-        "todayMovement": 1462687,
-        "movement": 1462687
+        "balance": 8464751,
+        "todayMovement": 1510570,
+        "movement": 1510570
       }
     }
   },
   "salesTrend": [
-    {
-      "date": "2026-09-28",
-      "quantity": 1,
-      "sum": 50
-    },
     {
       "date": "2026-09-29",
       "quantity": 25,
@@ -516,16 +511,16 @@
     },
     {
       "date": "2026-12-27",
-      "quantity": 39,
-      "sum": 45821
+      "quantity": 40,
+      "sum": 49111
+    },
+    {
+      "date": "2026-12-28",
+      "quantity": 2,
+      "sum": 1800
     }
   ],
   "ordersTrend": [
-    {
-      "date": "2026-09-28",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-09-29",
       "quantity": 0,
@@ -975,23 +970,22 @@
       "date": "2026-12-27",
       "quantity": 0,
       "sum": 0
+    },
+    {
+      "date": "2026-12-28",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "moneyTrend": {
-    "creditTotal": 18023659,
+    "creditTotal": 18071543,
     "debitTotal": 9606791,
     "series": [
       {
-        "date": "2026-09-28",
-        "credit": 0,
-        "debit": 0,
-        "balance": 0
-      },
-      {
         "date": "2026-09-29",
-        "credit": 52387,
+        "credit": 25030,
         "debit": 0,
-        "balance": 52387
+        "balance": 25030
       },
       {
         "date": "2026-09-30",
@@ -1526,6 +1520,12 @@
         "credit": 0,
         "debit": 0,
         "balance": 0
+      },
+      {
+        "date": "2026-12-28",
+        "credit": 47883,
+        "debit": 0,
+        "balance": 47883
       }
     ]
   },
@@ -2024,8 +2024,8 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1658066,
-      "profit": 893854,
+      "sum": 1658321,
+      "profit": 894773,
       "margin": 54
     }
   ],
