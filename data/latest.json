@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:28:24.052Z",
+  "updatedAt": "2026-12-29T14:31:18.046Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -53609
+        "count": 36,
+        "amount": 43745,
+        "movementAmount": -9864
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 47,
-        "amount": 53609,
-        "movementAmount": -484389
+        "count": 83,
+        "amount": 97354,
+        "movementAmount": -440644
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 1259,
-        "amount": 1550129,
-        "movementAmount": 94412
+        "count": 1295,
+        "amount": 1593874,
+        "movementAmount": 138157
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-09-30",
-      "quantity": 28,
-      "sum": 21963
+      "quantity": 20,
+      "sum": 14974
     },
     {
       "date": "2026-10-01",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-29",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 16,
+      "sum": 18888
     }
   ],
   "ordersTrend": [
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4645,
-    "totalValueRub": 1680712,
+    "totalValueRub": 1659771,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Клубника Киви Гранат",
@@ -1566,6 +1566,12 @@
       {
         "name": "(МТ) Black Burn 25гр Apple Shock - Кислое зелёное яблоко",
         "code": "04200",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Bananini - Банан",
+        "code": "04199",
         "stock": 1,
         "uom": "шт"
       },
@@ -1706,12 +1712,6 @@
         "code": "05543",
         "stock": 1,
         "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Kiwi Stoner - Смузи из киви",
-        "code": "01492",
-        "stock": 0,
-        "uom": "шт"
       }
     ],
     "staleStock": [
@@ -1720,70 +1720,70 @@
         "code": "00006",
         "stock": 3,
         "uom": "шт",
-        "stockDays": 605
+        "stockDays": 606
       },
       {
         "name": "HA-122 Мундштук алюминий 30 см",
         "code": "00897",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 600
+        "stockDays": 601
       },
       {
         "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
         "code": "00391",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 600
+        "stockDays": 601
       },
       {
         "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
         "code": "00403",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 600
+        "stockDays": 601
       },
       {
         "name": "Уголь ROCK CUBE 25mm 72 куб",
         "code": "2",
         "stock": 5,
         "uom": "шт",
-        "stockDays": 600
+        "stockDays": 601
       },
       {
         "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 595
+        "stockDays": 596
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 595
+        "stockDays": 596
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 595
+        "stockDays": 596
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 595
+        "stockDays": 596
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 595
+        "stockDays": 596
       }
     ],
     "outOfStock": [
@@ -1943,25 +1943,25 @@
     {
       "name": "Картридж Vaporesso XROS 0.6 Ом 3мл - 1шт",
       "code": "03136",
-      "quantity": 89,
-      "sum": 31080,
-      "profit": 18353,
+      "quantity": 91,
+      "sum": 31780,
+      "profit": 18767,
       "margin": 59
     },
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 85,
-      "sum": 29795,
-      "profit": 17215,
+      "quantity": 86,
+      "sum": 30145,
+      "profit": 17417,
       "margin": 58
     },
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
-      "quantity": 76,
-      "sum": 25966,
-      "profit": 15084,
+      "quantity": 77,
+      "sum": 26316,
+      "profit": 15291,
       "margin": 58
     },
     {
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1643257,
-      "profit": 887824,
+      "sum": 1653927,
+      "profit": 893365,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 22468,
-      "sum": 24211778,
-      "profit": 12705772,
-      "lastDemandDate": "2026-12-28 22:19:00.000"
+      "demandsCount": 22504,
+      "sum": 24255523,
+      "profit": 12728576,
+      "lastDemandDate": "2026-12-29 17:25:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
