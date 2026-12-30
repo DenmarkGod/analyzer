@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:54:16.591Z",
+  "updatedAt": "2026-12-30T13:39:06.801Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -83468
+        "count": 30,
+        "amount": 43570,
+        "movementAmount": -39898
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 118,
-        "amount": 137077,
-        "movementAmount": -400921
+        "count": 148,
+        "amount": 180646,
+        "movementAmount": -357352
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 1330,
-        "amount": 1633597,
-        "movementAmount": 177880
+        "count": 1360,
+        "amount": 1677167,
+        "movementAmount": 221449
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-10-01",
-      "quantity": 33,
-      "sum": 29734
+      "quantity": 29,
+      "sum": 25463
     },
     {
       "date": "2026-10-02",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2026-12-30",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 12,
+      "sum": 11805
     }
   ],
   "ordersTrend": [
@@ -1530,8 +1530,8 @@
     ]
   },
   "stock": {
-    "totalSkuCount": 4645,
-    "totalValueRub": 1641752,
+    "totalSkuCount": 4660,
+    "totalValueRub": 1684897,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Клубника Киви Гранат",
@@ -1558,33 +1558,9 @@
         "uom": "шт"
       },
       {
-        "name": "(МТ) Black Burn 25гр Ananas Shock - Кислый ананас",
-        "code": "01474",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Apple Shock - Кислое зелёное яблоко",
-        "code": "04200",
-        "stock": 1,
-        "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Bananini - Банан",
-        "code": "04199",
-        "stock": 1,
-        "uom": "шт"
-      },
-      {
         "name": "(МТ) Black Burn 25гр Barberry Shock - Кислый барбарис",
         "code": "04202",
         "stock": 1,
-        "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Berry Halls - Ягодный холлс",
-        "code": "06029",
-        "stock": 0,
         "uom": "шт"
       },
       {
@@ -1594,38 +1570,8 @@
         "uom": "шт"
       },
       {
-        "name": "(МТ) Black Burn 25гр BlackBerry Lemonade - Ежевичный лимонад",
-        "code": "01477",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Blackcola - Кола",
-        "code": "01478",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Blueberry - Голубика",
-        "code": "04320",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Brownie - Брауни",
-        "code": "01848",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
         "name": "(МТ) Black Burn 25гр Bubble Gum - Фруктовая жвачка",
         "code": "01479",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Cane Mint - Тросниковая мята",
-        "code": "01855",
         "stock": 0,
         "uom": "шт"
       },
@@ -1633,12 +1579,6 @@
         "name": "(МТ) Black Burn 25гр Cherry Garden - Вишнёво-черешневый сок",
         "code": "01822",
         "stock": 1,
-        "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Cherry Shock - Кислая вишня",
-        "code": "04324",
-        "stock": 0,
         "uom": "шт"
       },
       {
@@ -1666,33 +1606,9 @@
         "uom": "шт"
       },
       {
-        "name": "(МТ) Black Burn 25гр Epic Yogurt - Черничный йогурт",
-        "code": "01484",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Famous Apple - Зелёное яблоко со льдом",
-        "code": "01486",
-        "stock": 0,
-        "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Garnet - Гранат",
-        "code": "01487",
-        "stock": 1,
-        "uom": "шт"
-      },
-      {
         "name": "(МТ) Black Burn 25гр Gooseberry Shock - Кислый крыжовник",
         "code": "04322",
         "stock": 1,
-        "uom": "шт"
-      },
-      {
-        "name": "(МТ) Black Burn 25гр Guf Ice Baby - Ягодный сорбет с грейпфрутом",
-        "code": "01490",
-        "stock": 0,
         "uom": "шт"
       },
       {
@@ -1712,6 +1628,78 @@
         "code": "05543",
         "stock": 1,
         "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Lemon Sweets - Лимонные леденцы",
+        "code": "04321",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Lemon Waffles - Лимонные вафли",
+        "code": "06030",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Original Popcorn - Оригинальный попкорн",
+        "code": "06032",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Overdose - Лимон-лайм",
+        "code": "01496",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Pina Colada - Пина Колада",
+        "code": "01498",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Pistachio Ice Snow - Фисташковое мороженое",
+        "code": "04325",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Pomelo - Помело",
+        "code": "01847",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Red Kiwi - Красный Киви",
+        "code": "04313",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Summer Basket - Ягодный микс",
+        "code": "04323",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Tropic Jack - Джекфрут",
+        "code": "05544",
+        "stock": 0,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Клюквенный морс",
+        "code": "05546",
+        "stock": 1,
+        "uom": "шт"
+      },
+      {
+        "name": "(МТ) Black Burn 25гр Фиалковый лимонад",
+        "code": "06034",
+        "stock": 1,
+        "uom": "шт"
       }
     ],
     "staleStock": [
@@ -1720,70 +1708,70 @@
         "code": "00006",
         "stock": 3,
         "uom": "шт",
-        "stockDays": 606
+        "stockDays": 607
       },
       {
         "name": "HA-122 Мундштук алюминий 30 см",
         "code": "00897",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 601
+        "stockDays": 602
       },
       {
         "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
         "code": "00391",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 601
+        "stockDays": 602
       },
       {
         "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
         "code": "00403",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 601
+        "stockDays": 602
       },
       {
         "name": "Уголь ROCK CUBE 25mm 72 куб",
         "code": "2",
         "stock": 5,
         "uom": "шт",
-        "stockDays": 601
+        "stockDays": 602
       },
       {
         "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 596
+        "stockDays": 597
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 596
+        "stockDays": 597
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 596
+        "stockDays": 597
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 596
+        "stockDays": 597
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 596
+        "stockDays": 597
       }
     ],
     "outOfStock": [
@@ -1951,17 +1939,17 @@
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 87,
-      "sum": 30495,
-      "profit": 17619,
+      "quantity": 86,
+      "sum": 30145,
+      "profit": 17417,
       "margin": 58
     },
     {
       "name": "Картридж VAPORESSO XROS Top Fill Corex 3.0 0.8  3ml",
       "code": "03530",
-      "quantity": 79,
-      "sum": 27016,
-      "profit": 15706,
+      "quantity": 81,
+      "sum": 27716,
+      "profit": 16120,
       "margin": 58
     },
     {
@@ -2017,25 +2005,25 @@
       "code": "02381",
       "quantity": 5,
       "sum": 7900,
-      "profit": 3870,
-      "margin": 49
+      "profit": 3825,
+      "margin": 48
     }
   ],
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1686270,
-      "profit": 910965,
+      "sum": 1688549,
+      "profit": 911785,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 22539,
-      "sum": 24295246,
-      "profit": 12750280,
-      "lastDemandDate": "2026-12-29 22:19:00.000"
+      "demandsCount": 22569,
+      "sum": 24338815,
+      "profit": 12772595,
+      "lastDemandDate": "2026-12-30 16:29:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
