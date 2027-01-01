@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:19:44.373Z",
+  "updatedAt": "2027-01-01T14:29:03.190Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -7,9 +7,9 @@
   "dashboard": {
     "day": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -71613
+        "count": 20,
+        "amount": 23409,
+        "movementAmount": -48204
       },
       "orders": {
         "count": 0,
@@ -26,9 +26,9 @@
     },
     "week": {
       "sales": {
-        "count": 233,
-        "amount": 302831,
-        "movementAmount": -235167
+        "count": 253,
+        "amount": 326240,
+        "movementAmount": -211758
       },
       "orders": {
         "count": 0,
@@ -45,9 +45,9 @@
     },
     "month": {
       "sales": {
-        "count": 0,
-        "amount": 0,
-        "movementAmount": -1799352
+        "count": 20,
+        "amount": 23409,
+        "movementAmount": -1775943
       },
       "orders": {
         "count": 0,
@@ -66,8 +66,8 @@
   "salesTrend": [
     {
       "date": "2026-10-03",
-      "quantity": 49,
-      "sum": 50790
+      "quantity": 32,
+      "sum": 29328
     },
     {
       "date": "2026-10-04",
@@ -516,8 +516,8 @@
     },
     {
       "date": "2027-01-01",
-      "quantity": 0,
-      "sum": 0
+      "quantity": 4,
+      "sum": 3001
     }
   ],
   "ordersTrend": [
@@ -983,9 +983,9 @@
     "series": [
       {
         "date": "2026-10-03",
-        "credit": 82331,
+        "credit": 49520,
         "debit": 0,
-        "balance": 82331
+        "balance": 49520
       },
       {
         "date": "2026-10-04",
@@ -1531,7 +1531,7 @@
   },
   "stock": {
     "totalSkuCount": 4679,
-    "totalValueRub": 1673582,
+    "totalValueRub": 1663128,
     "lowStock": [
       {
         "name": "Ароматизатор пищевой NUM Ням со вкусом Клубника Киви Гранат",
@@ -1720,70 +1720,70 @@
         "code": "00006",
         "stock": 3,
         "uom": "шт",
-        "stockDays": 608
+        "stockDays": 609
       },
       {
         "name": "HA-122 Мундштук алюминий 30 см",
         "code": "00897",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 603
+        "stockDays": 604
       },
       {
         "name": "HA-132 Мундштук д/кальяна метал. (black/silver)",
         "code": "00391",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 603
+        "stockDays": 604
       },
       {
         "name": "HA-84 Мундштук д/кальяна тонкий дл.40см",
         "code": "00403",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 603
+        "stockDays": 604
       },
       {
         "name": "Уголь ROCK CUBE 25mm 72 куб",
         "code": "2",
         "stock": 5,
         "uom": "шт",
-        "stockDays": 603
+        "stockDays": 604
       },
       {
         "name": "БПК Картридж SOAK Q Какао с Маршмеллоу",
         "code": "01129",
         "stock": 2,
         "uom": "шт",
-        "stockDays": 598
+        "stockDays": 599
       },
       {
         "name": "Табак DARKSIDE SHOT Альпийский 30g",
         "code": "01088",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 598
+        "stockDays": 599
       },
       {
         "name": "Табак DARKSIDE SHOT Балтийский 30g",
         "code": "01097",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 598
+        "stockDays": 599
       },
       {
         "name": "Табак DARKSIDE SHOT Волжский 30g",
         "code": "01110",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 598
+        "stockDays": 599
       },
       {
         "name": "Табак DARKSIDE SHOT Кубанский 30g",
         "code": "01118",
         "stock": 1,
         "uom": "шт",
-        "stockDays": 598
+        "stockDays": 599
       }
     ],
     "outOfStock": [
@@ -1951,9 +1951,9 @@
     {
       "name": "Картридж Vaporesso XROS 0.4 Ом 3мл",
       "code": "04897",
-      "quantity": 85,
-      "sum": 29795,
-      "profit": 17215,
+      "quantity": 83,
+      "sum": 29095,
+      "profit": 16811,
       "margin": 58
     },
     {
@@ -2024,18 +2024,18 @@
   "channels": [
     {
       "name": "Точка продаж",
-      "sum": 1768637,
-      "profit": 955614,
+      "sum": 1767389,
+      "profit": 954751,
       "margin": 54
     }
   ],
   "topCounterparties": [
     {
       "name": "Розничный покупатель",
-      "demandsCount": 22654,
-      "sum": 24461000,
-      "profit": 12840465,
-      "lastDemandDate": "2026-12-31 20:05:00.000"
+      "demandsCount": 22674,
+      "sum": 24484409,
+      "profit": 12853421,
+      "lastDemandDate": "2027-01-01 17:26:00.000"
     },
     {
       "name": "ИП Бикмухаметов",
