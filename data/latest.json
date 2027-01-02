@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:14:33.781Z",
+  "updatedAt": "2027-01-02T04:49:41.158Z",
   "windowDays": {
     "trend": 90,
     "profit": 30
@@ -64,11 +64,6 @@
     }
   },
   "salesTrend": [
-    {
-      "date": "2026-10-03",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-10-04",
       "quantity": 36,
@@ -518,14 +513,14 @@
       "date": "2027-01-01",
       "quantity": 45,
       "sum": 50577
+    },
+    {
+      "date": "2027-01-02",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "ordersTrend": [
-    {
-      "date": "2026-10-03",
-      "quantity": 0,
-      "sum": 0
-    },
     {
       "date": "2026-10-04",
       "quantity": 0,
@@ -975,18 +970,17 @@
       "date": "2027-01-01",
       "quantity": 0,
       "sum": 0
+    },
+    {
+      "date": "2027-01-02",
+      "quantity": 0,
+      "sum": 0
     }
   ],
   "moneyTrend": {
     "creditTotal": 18384973,
     "debitTotal": 9606791,
     "series": [
-      {
-        "date": "2026-10-03",
-        "credit": 49520,
-        "debit": 0,
-        "balance": 49520
-      },
       {
         "date": "2026-10-04",
         "credit": 33869,
@@ -1526,6 +1520,12 @@
         "credit": 41584,
         "debit": 0,
         "balance": 41584
+      },
+      {
+        "date": "2027-01-02",
+        "credit": 0,
+        "debit": 0,
+        "balance": 0
       }
     ]
   },
